@@ -1,0 +1,501 @@
+order_id,customer_id,age,account_age_days,customer_segment,country,platform,device_type,payment_method,product_category,avg_order_value_usd,refund_amount_requested_usd,is_high_value_item,discount_used,order_date,return_date,days_to_return,return_reason,total_orders_lifetime,total_returns_lifetime,return_rate_pct,item_returned_opened,return_packaging_intact,photo_evidence_provided,tracking_number_valid,shipping_carrier,address_change_before_delivery,refund_to_different_account,multiple_accounts_flag,customer_support_contacts,previous_dispute_count,wishlist_to_cart_time_hrs,review_left_after_return,abuse_type,abuse_label
+TEST00000,CUSTX908528,61,1907,Bronze,AU,Mobile App,iPhone,Debit Card,Clothing,214.13,130.84,0.0,1,2023-08-17,2023-09-13,27.0,Changed Mind,58,17,29.3,1,1,0,1,USPS,0.0,0,0.0,4,3,3.92,1,Wardrobing,3
+TEST00001,CUSTX139753,64,1712,Gold,CA,Web Browser,Windows PC,Crypto,Books,296.41,,1.0,0,2024-01-20,2024-02-02,13.0,Gift Duplicate,36,2,5.6,1,0,1,1,FedEx,0.0,0,0.0,1,0,3.5,0,Legitimate,0
+TEST00002,CUSTX281603,24,313,Silver,FR,Tablet App,iPhone,Crypto,Toys,120.65,114.69,0.0,1,2023-03-01,2023-04-25,55.0,Accidental Order,80,13,16.2,1,1,0,1,DHL,0.0,0,0.0,0,3,1.37,0,Wardrobing,3
+TEST00003,CUSTX498409,67,395,Bronze,CA,Tablet App,iPhone,Buy Now Pay Later,Clothing,95.54,85.05,0.0,1,2023-06-25,2023-07-03,8.0,Too Large,25,4,16.0,1,1,0,1,FedEx,0.0,0,0.0,0,0,2.37,0,Legitimate,0
+TEST00004,CUSTX488275,46,1566,Bronze,UK,Mobile App,iPad,Gift Card,Sports,282.16,245.87,1.0,0,2022-09-27,2022-10-17,20.0,Found Better Price,57,6,10.5,0,1,1,1,DHL,,0,0.0,1,0,15.95,0,Legitimate,0
+TEST00005,CUSTX168949,70,1124,Bronze,AU,Tablet App,Android,Credit Card,Beauty,54.66,39.57,0.0,0,2023-12-28,2024-01-11,14.0,Item Not Received,45,1,2.2,1,1,0,1,DHL,0.0,0,0.0,2,0,9.81,0,Legitimate,0
+TEST00006,CUSTX627800,56,1234,New,CA,Web Browser,iPad,Buy Now Pay Later,Books,161.16,,0.0,0,2024-01-19,2024-01-24,5.0,Too Small,78,1,1.3,0,1,1,1,DHL,0.0,0,0.0,2,1,27.54,0,Legitimate,0
+TEST00007,CUSTX228165,49,1417,Bronze,US,Web Browser,Android,Crypto,Home & Kitchen,243.05,257.65,1.0,0,2022-12-02,2022-12-04,2.0,Arrived Late,39,25,64.1,1,0,0,0,FedEx,0.0,0,1.0,6,3,,0,Fraudulent Return,2
+TEST00008,CUSTX932230,41,2057,New,US,Mobile App,iPad,Credit Card,Clothing,95.84,91.73,0.0,0,2022-11-07,2022-12-06,29.0,Accidental Order,38,4,10.5,0,0,0,1,DHL,1.0,0,0.0,1,0,8.1,0,Legitimate,0
+TEST00009,CUSTX594698,64,2166,New,CA,Tablet App,MacBook,PayPal,Sports,118.12,95.24,0.0,0,2022-11-12,2022-11-20,8.0,Item Not Received,14,2,14.3,0,1,1,1,UPS,0.0,0,0.0,1,0,8.6,1,Legitimate,0
+TEST00010,CUSTX907296,38,588,,UK,Tablet App,MacBook,Crypto,Toys,163.33,,0.0,0,2022-12-26,2023-01-25,30.0,Arrived Late,39,6,15.4,0,1,1,1,DHL,0.0,0,0.0,2,0,49.41,0,Legitimate,0
+TEST00011,CUSTX944220,68,1849,New,US,Web Browser,MacBook,Crypto,Electronics,113.08,88.35,0.0,0,2022-06-22,2022-07-07,15.0,Defective/Broken,16,2,12.5,0,1,0,1,USPS,0.0,0,0.0,0,0,0.85,0,Legitimate,0
+TEST00012,CUSTX714931,35,571,Bronze,CA,Tablet App,iPhone,Credit Card,Electronics,284.63,324.55,1.0,0,2023-10-31,2023-11-03,3.0,Not As Described,73,12,16.4,1,1,0,1,UPS,1.0,1,1.0,4,0,4.4,0,Fraudulent Return,2
+TEST00013,CUSTX233636,34,1371,Silver,AU,Web Browser,MacBook,Crypto,Jewelry,200.89,201.83,0.0,1,2023-10-01,2023-10-31,30.0,Too Small,64,4,6.2,1,1,1,1,DHL,0.0,0,0.0,1,0,51.49,1,Legitimate,0
+TEST00014,CUSTX582579,26,1555,Bronze,AU,Web Browser,iPhone,Crypto,Jewelry,125.63,128.93,0.0,0,2023-02-05,2023-02-13,8.0,Gift Duplicate,85,34,40.0,1,0,0,1,USPS,0.0,0,0.0,6,1,38.76,0,Policy Abuser,1
+TEST00015,CUSTX319387,29,857,Silver,FR,Mobile App,iPad,Crypto,Electronics,102.51,94.95,0.0,0,2023-11-30,2023-12-20,20.0,Too Small,84,12,14.3,0,1,0,1,USPS,0.0,0,0.0,0,1,28.04,0,Legitimate,0
+TEST00016,CUSTX277067,35,944,Bronze,AU,Web Browser,MacBook,Credit Card,Books,133.35,108.36,0.0,0,2022-07-11,2022-08-08,28.0,Defective/Broken,52,3,5.8,1,1,0,1,USPS,0.0,0,0.0,0,0,8.1,0,Legitimate,0
+TEST00017,CUSTX652565,70,888,New,UK,Mobile App,Windows PC,Buy Now Pay Later,Electronics,188.82,192.86,0.0,1,2024-01-12,2024-01-27,,Wrong Item Sent,13,9,69.2,0,0,0,1,UPS,0.0,0,0.0,3,4,11.29,1,Policy Abuser,1
+TEST00018,CUSTX577764,56,622,New,DE,Web Browser,Windows PC,Buy Now Pay Later,Sports,71.72,71.14,,0,2023-04-17,2023-04-25,8.0,Wrong Item Sent,24,3,12.5,1,1,0,1,DHL,0.0,0,0.0,0,1,18.79,1,Legitimate,0
+TEST00019,CUSTX228297,61,2043,Bronze,AU,Tablet App,Windows PC,Gift Card,Beauty,231.3,189.93,1.0,1,2024-01-15,2024-01-20,,Gift Duplicate,73,5,6.8,0,1,0,1,DHL,0.0,0,0.0,1,1,3.01,1,Legitimate,0
+TEST00020,CUSTX525505,50,2376,Bronze,FR,Web Browser,Windows PC,Gift Card,Sports,127.13,125.61,0.0,1,2022-07-14,2022-08-07,24.0,Gift Duplicate,30,3,10.0,0,0,0,1,FedEx,0.0,0,0.0,0,1,54.03,0,Legitimate,0
+TEST00021,CUSTX759758,53,763,Bronze,US,Tablet App,Windows PC,Credit Card,Sports,139.89,138.9,0.0,0,2023-06-29,2023-07-05,6.0,Accidental Order,15,1,6.7,0,1,1,1,FedEx,0.0,0,0.0,0,2,48.9,0,Legitimate,0
+TEST00022,CUSTX868585,35,806,Silver,IN,Mobile App,iPhone,Crypto,Shoes,539.69,485.91,1.0,0,2023-10-22,2023-11-19,28.0,Too Small,37,21,56.8,1,0,0,1,USPS,0.0,0,,3,3,4.04,0,Wardrobing,3
+TEST00023,CUSTX357827,28,2365,Bronze,CA,Mobile App,Android,Buy Now Pay Later,Home & Kitchen,98.56,79.33,0.0,1,2024-01-21,2024-01-23,2.0,Gift Duplicate,41,1,2.4,1,1,1,1,UPS,,0,0.0,0,0,47.8,0,Legitimate,0
+TEST00024,CUSTX146277,37,1681,Bronze,DE,Tablet App,Android,Gift Card,Sports,107.53,98.21,0.0,0,2022-10-04,2022-10-24,20.0,Too Small,63,9,14.3,0,0,0,1,FedEx,0.0,0,0.0,0,0,0.7,1,Legitimate,0
+TEST00025,CUSTX509313,61,109,Bronze,US,Mobile App,Android,Crypto,Toys,89.96,98.74,0.0,0,2023-04-20,2023-04-23,3.0,Wrong Item Sent,49,1,2.0,0,1,1,1,DHL,0.0,0,0.0,0,0,38.17,0,Legitimate,0
+TEST00026,CUSTX690465,68,723,Gold,US,Mobile App,Android,Crypto,Sports,147.52,145.85,0.0,0,2023-03-11,2023-03-17,6.0,Too Large,75,59,78.7,1,0,0,1,UPS,0.0,0,0.0,3,3,1.47,0,Policy Abuser,1
+TEST00027,CUSTX124284,29,2231,Bronze,US,Web Browser,iPhone,Crypto,Clothing,420.26,358.0,1.0,0,2023-07-13,2023-07-18,5.0,Not As Described,29,12,41.4,1,1,1,0,FedEx,0.0,1,0.0,2,2,4.42,0,Fraudulent Return,2
+TEST00028,CUSTX253306,60,2447,Bronze,FR,Mobile App,MacBook,Buy Now Pay Later,Beauty,255.43,267.85,1.0,0,2023-12-07,2023-12-15,8.0,Accidental Order,37,2,5.4,1,1,0,1,DHL,0.0,0,0.0,0,0,62.65,0,Legitimate,0
+TEST00029,CUSTX578929,23,765,Silver,CA,Tablet App,MacBook,Buy Now Pay Later,Electronics,115.16,,0.0,0,2023-01-14,2023-01-23,9.0,Not As Described,10,1,10.0,1,0,0,1,UPS,,0,0.0,1,0,,0,Legitimate,0
+TEST00030,CUSTX435754,63,1413,Bronze,IN,Web Browser,iPhone,Gift Card,Electronics,120.14,108.51,0.0,0,2024-01-15,2024-02-05,21.0,Not As Described,42,0,0.0,0,0,1,1,USPS,,0,0.0,1,0,42.81,0,Legitimate,0
+TEST00031,CUSTX555826,42,1085,New,IN,Mobile App,Android,Credit Card,Books,25.14,23.76,0.0,1,2023-04-09,2023-04-13,,Too Small,81,3,3.7,0,1,1,1,DHL,0.0,0,0.0,0,2,75.47,0,Legitimate,0
+TEST00032,CUSTX912689,38,113,Gold,AU,Tablet App,iPad,Credit Card,Clothing,76.27,95.4,0.0,0,2023-04-10,2023-04-16,6.0,Gift Duplicate,85,12,14.1,0,0,0,1,UPS,0.0,0,,0,0,72.92,1,Legitimate,0
+TEST00033,CUSTX968835,65,539,Gold,UK,Tablet App,iPhone,PayPal,Beauty,288.23,,1.0,0,2023-04-23,2023-05-18,25.0,Too Large,36,14,38.9,1,1,1,1,DHL,0.0,0,1.0,1,5,1.36,1,Policy Abuser,1
+TEST00034,CUSTX953957,24,870,New,FR,Web Browser,iPhone,PayPal,Home & Kitchen,101.71,92.74,0.0,0,2023-06-10,2023-06-24,14.0,Wrong Item Sent,55,2,3.6,0,1,1,1,USPS,0.0,0,0.0,1,1,37.33,0,Legitimate,0
+TEST00035,CUSTX650052,20,1495,Silver,UK,Mobile App,iPad,Debit Card,Clothing,260.11,233.2,1.0,0,2023-06-18,2023-07-31,43.0,Too Large,63,16,25.4,1,1,0,1,UPS,0.0,0,0.0,5,4,1.14,0,Wardrobing,3
+TEST00036,CUSTX894542,56,1902,Silver,AU,Web Browser,Android,PayPal,Electronics,34.35,34.95,0.0,1,2022-09-22,2022-10-18,26.0,Too Small,82,2,2.4,0,1,1,1,FedEx,0.0,0,0.0,2,1,15.4,0,Legitimate,0
+TEST00037,CUSTX585399,58,148,Bronze,UK,Mobile App,Android,Credit Card,Home & Kitchen,191.63,158.87,,0,2022-10-20,2022-11-17,28.0,Found Better Price,77,2,2.6,0,0,0,1,USPS,1.0,0,0.0,0,0,63.04,1,Legitimate,0
+TEST00038,CUSTX645668,51,2348,Bronze,UK,Mobile App,Android,Debit Card,Shoes,82.66,76.66,0.0,1,2023-10-07,2023-10-10,3.0,Item Not Received,75,10,13.3,0,1,0,1,UPS,0.0,0,0.0,0,1,60.73,1,Legitimate,0
+TEST00039,CUSTX614798,48,909,New,UK,Web Browser,MacBook,Buy Now Pay Later,Sports,220.9,241.4,1.0,1,2022-06-03,2022-06-07,4.0,Quality Issue,59,34,57.6,1,0,1,1,UPS,1.0,0,0.0,6,3,1.4,1,Fraudulent Return,2
+TEST00040,CUSTX949417,45,1006,Bronze,DE,Tablet App,Android,PayPal,Clothing,632.59,533.36,1.0,1,2022-06-15,2022-07-29,44.0,Accidental Order,70,14,20.0,1,1,0,1,DHL,0.0,0,0.0,4,9,0.96,1,Wardrobing,3
+TEST00041,CUSTX817073,27,843,Platinum,AU,Web Browser,Android,Gift Card,Home & Kitchen,123.5,114.21,0.0,0,2023-04-10,2023-04-28,18.0,Gift Duplicate,25,11,44.0,1,0,0,1,DHL,0.0,0,0.0,5,3,56.66,0,Policy Abuser,1
+TEST00042,CUSTX331851,45,2167,Silver,AU,Tablet App,MacBook,Debit Card,Electronics,297.32,277.98,1.0,0,2023-04-20,2023-05-03,13.0,Accidental Order,7,0,0.0,1,1,0,1,UPS,0.0,0,0.0,0,0,17.85,0,Legitimate,0
+TEST00043,CUSTX219851,22,469,New,US,Web Browser,iPad,Credit Card,Clothing,108.74,84.92,0.0,0,2022-10-06,2022-11-05,30.0,Defective/Broken,28,4,14.3,0,1,0,1,FedEx,0.0,0,,0,0,,1,Legitimate,0
+TEST00044,CUSTX294959,41,1723,Gold,US,Web Browser,iPad,Crypto,Jewelry,122.83,99.29,0.0,0,2023-08-26,2023-09-15,20.0,Wrong Item Sent,60,8,13.3,0,1,1,0,DHL,0.0,0,0.0,0,0,20.31,0,Legitimate,0
+TEST00045,CUSTX963084,46,1606,Gold,IN,Web Browser,Windows PC,PayPal,Jewelry,995.59,721.85,1.0,0,2023-03-23,2023-05-06,44.0,Quality Issue,80,45,56.2,1,1,0,1,DHL,0.0,0,0.0,3,3,3.2,0,Wardrobing,3
+TEST00046,CUSTX301550,56,718,Bronze,IN,Web Browser,Android,Crypto,Home & Kitchen,108.84,100.91,0.0,0,2023-09-28,2023-10-07,9.0,Changed Mind,78,56,71.8,1,0,0,1,DHL,0.0,0,1.0,6,4,25.47,0,Policy Abuser,1
+TEST00047,CUSTX329729,52,2230,New,CA,Web Browser,Windows PC,Buy Now Pay Later,Clothing,272.9,241.42,,0,2022-09-15,2022-10-27,42.0,Quality Issue,14,4,28.6,1,1,0,1,FedEx,0.0,0,0.0,3,5,1.84,0,Wardrobing,3
+TEST00048,CUSTX798982,45,2027,Gold,US,Web Browser,iPad,PayPal,Books,289.63,262.33,1.0,0,2023-06-14,2023-07-07,23.0,Not As Described,62,35,56.5,1,0,0,1,UPS,0.0,0,1.0,1,2,80.49,0,Policy Abuser,1
+TEST00049,CUSTX737968,21,1758,Gold,AU,Mobile App,iPhone,Gift Card,Jewelry,75.61,73.83,0.0,0,2023-08-18,2023-09-11,24.0,Quality Issue,58,5,8.6,0,1,1,1,DHL,0.0,0,0.0,1,1,73.07,1,Legitimate,0
+TEST00050,CUSTX356609,45,838,Gold,AU,Mobile App,MacBook,Buy Now Pay Later,Jewelry,115.51,121.34,,0,2022-08-24,2022-09-22,29.0,Wrong Item Sent,59,29,49.2,1,0,0,1,DHL,0.0,0,0.0,1,3,0.65,0,Wardrobing,3
+TEST00051,CUSTX669182,45,1892,Bronze,DE,Tablet App,Windows PC,Credit Card,Home & Kitchen,145.8,169.84,0.0,1,2022-06-14,2022-06-16,2.0,Accidental Order,16,6,37.5,0,0,1,0,DHL,0.0,0,1.0,2,2,2.34,0,Fraudulent Return,2
+TEST00052,CUSTX181631,47,1060,Gold,AU,Mobile App,iPad,Buy Now Pay Later,Jewelry,203.71,172.86,1.0,0,2022-06-28,2022-07-17,19.0,Item Not Received,15,0,0.0,0,1,0,1,USPS,0.0,0,0.0,0,0,,0,Legitimate,0
+TEST00053,CUSTX339239,29,105,Bronze,UK,Tablet App,Windows PC,Crypto,Clothing,285.71,252.32,1.0,1,2023-05-10,2023-05-22,12.0,Too Large,9,1,11.1,0,1,0,1,UPS,0.0,0,0.0,0,0,44.38,1,Legitimate,0
+TEST00054,CUSTX351419,32,483,Bronze,DE,Mobile App,iPad,PayPal,Shoes,533.12,358.0,1.0,1,2022-12-29,2023-02-04,37.0,Arrived Late,8,1,12.5,1,1,0,1,UPS,0.0,0,0.0,7,4,3.75,1,Wardrobing,3
+TEST00055,CUSTX974073,38,2127,Gold,DE,Web Browser,MacBook,Buy Now Pay Later,Beauty,112.81,123.82,0.0,0,2022-11-07,2022-12-02,25.0,Found Better Price,42,2,4.8,0,1,1,1,UPS,0.0,0,0.0,1,4,,0,Legitimate,0
+TEST00056,CUSTX160774,44,1281,Bronze,US,Mobile App,MacBook,Credit Card,Home & Kitchen,320.18,242.17,1.0,0,2022-06-08,2022-06-13,5.0,Wrong Item Sent,50,5,10.0,0,1,1,1,UPS,0.0,0,0.0,0,1,10.67,1,Legitimate,0
+TEST00057,CUSTX651181,21,1478,Silver,US,Web Browser,MacBook,Crypto,Clothing,48.7,46.24,0.0,0,2023-07-29,2023-08-09,11.0,Arrived Late,43,3,7.0,0,0,1,1,USPS,0.0,0,0.0,0,0,16.16,1,Legitimate,0
+TEST00058,CUSTX918816,66,1985,New,IN,Mobile App,iPad,Gift Card,Home & Kitchen,150.14,117.83,0.0,0,2022-08-13,2022-08-25,12.0,Defective/Broken,67,4,6.0,0,1,0,1,UPS,0.0,0,0.0,1,2,20.96,0,Legitimate,0
+TEST00059,CUSTX347588,33,486,Silver,UK,Mobile App,Android,Debit Card,Jewelry,177.48,140.87,0.0,1,2022-09-28,2022-09-29,,Wrong Item Sent,11,0,0.0,0,1,1,1,USPS,0.0,0,0.0,0,0,37.12,0,Legitimate,0
+TEST00060,CUSTX546659,50,2299,New,UK,Web Browser,Windows PC,PayPal,Clothing,216.0,202.63,0.0,0,2023-10-08,2023-11-06,29.0,Too Small,19,1,5.3,1,1,0,1,USPS,0.0,0,0.0,0,0,59.77,0,Legitimate,0
+TEST00061,CUSTX167816,22,753,New,US,Mobile App,iPad,Gift Card,Electronics,242.84,206.88,1.0,0,2023-10-15,2023-10-25,10.0,Not As Described,62,3,4.8,0,1,0,1,FedEx,0.0,0,,1,1,27.79,0,Legitimate,0
+TEST00062,CUSTX724472,69,2120,New,FR,Web Browser,iPhone,Credit Card,Clothing,196.31,143.37,0.0,0,2023-02-27,2023-03-04,5.0,Not As Described,34,1,2.9,1,1,1,1,USPS,0.0,0,0.0,0,1,14.73,0,Legitimate,0
+TEST00063,CUSTX585461,54,2272,Bronze,UK,Web Browser,iPhone,Buy Now Pay Later,Clothing,177.44,199.59,1.0,1,2023-12-12,2024-01-02,21.0,Too Large,48,2,4.2,1,1,0,1,UPS,0.0,0,0.0,1,1,57.39,0,Legitimate,0
+TEST00064,CUSTX244350,18,507,Bronze,DE,Mobile App,iPad,Crypto,Clothing,62.12,44.2,0.0,0,2023-03-27,2023-04-02,6.0,Found Better Price,52,5,9.6,0,1,0,1,DHL,0.0,0,0.0,0,0,46.15,0,Legitimate,0
+TEST00065,CUSTX853574,63,90,Bronze,AU,Web Browser,MacBook,Debit Card,Clothing,102.17,88.06,0.0,1,2023-02-23,2023-03-07,12.0,Defective/Broken,63,8,12.7,0,0,0,1,USPS,0.0,0,0.0,2,1,,0,Legitimate,0
+TEST00066,CUSTX846234,55,693,New,IN,Tablet App,Android,Buy Now Pay Later,Electronics,147.2,141.98,0.0,0,2023-03-26,2023-03-30,4.0,Found Better Price,71,5,7.0,0,1,1,1,FedEx,0.0,0,0.0,0,0,41.48,0,Legitimate,0
+TEST00067,CUSTX573945,18,89,Bronze,UK,Web Browser,Android,Credit Card,Clothing,119.32,139.78,0.0,0,2023-07-20,2023-08-03,14.0,Too Small,46,6,13.0,0,1,1,1,UPS,0.0,0,0.0,0,0,38.64,0,Legitimate,0
+TEST00068,CUSTX772057,31,1292,Silver,DE,Mobile App,iPhone,Credit Card,Clothing,70.3,63.54,,0,2022-08-09,2022-09-04,26.0,Defective/Broken,26,12,46.2,1,1,0,1,USPS,0.0,0,0.0,3,2,0.48,0,Wardrobing,3
+TEST00069,CUSTX943060,67,1422,Bronze,UK,Tablet App,Android,Crypto,Toys,700.9,783.3,1.0,1,2023-01-31,2023-02-04,4.0,Too Large,34,22,64.7,1,0,1,0,UPS,0.0,0,0.0,3,8,3.27,0,Fraudulent Return,2
+TEST00070,CUSTX288349,31,2058,New,IN,Tablet App,iPad,Gift Card,Electronics,180.7,156.7,0.0,0,2023-06-05,2023-06-16,11.0,Wrong Item Sent,76,7,9.2,0,1,0,1,FedEx,0.0,0,0.0,1,0,33.73,0,Legitimate,0
+TEST00071,CUSTX765190,48,974,Silver,FR,Mobile App,iPhone,Debit Card,Electronics,278.24,205.66,1.0,0,2022-07-13,2022-07-23,10.0,Too Small,54,2,3.7,0,1,0,1,UPS,0.0,0,0.0,0,0,22.94,0,Legitimate,0
+TEST00072,CUSTX128934,68,984,Gold,AU,Tablet App,Android,Crypto,Beauty,138.01,129.92,0.0,0,2023-04-22,2023-05-03,11.0,Quality Issue,75,11,14.7,0,0,1,1,DHL,,0,0.0,0,0,20.5,0,Legitimate,0
+TEST00073,CUSTX377049,25,400,Platinum,DE,Tablet App,Windows PC,Gift Card,Electronics,97.52,65.59,0.0,0,2023-09-14,2023-10-01,17.0,Wrong Item Sent,73,40,54.8,1,0,1,1,FedEx,0.0,0,0.0,2,2,7.03,1,Policy Abuser,1
+TEST00074,CUSTX687507,57,2298,New,IN,Web Browser,Windows PC,Credit Card,Home & Kitchen,45.58,42.7,0.0,0,2023-02-18,2023-03-12,22.0,Changed Mind,69,9,13.0,0,0,1,1,DHL,0.0,0,0.0,0,1,14.09,1,Legitimate,0
+TEST00075,CUSTX738627,21,1149,,AU,Tablet App,iPad,Credit Card,Books,68.09,64.98,0.0,0,2023-10-15,2023-10-22,7.0,Quality Issue,48,5,10.4,0,1,0,1,DHL,0.0,0,0.0,0,1,7.82,0,Legitimate,0
+TEST00076,CUSTX960273,69,2452,Gold,US,Mobile App,MacBook,Debit Card,Sports,176.49,185.1,0.0,0,2023-11-10,2023-11-12,,Changed Mind,40,19,47.5,1,1,0,0,UPS,0.0,0,1.0,1,3,1.56,0,Fraudulent Return,2
+TEST00077,CUSTX517180,53,2394,,FR,Web Browser,iPhone,Buy Now Pay Later,Electronics,301.9,213.18,1.0,0,2023-12-16,2023-12-19,3.0,Too Small,27,2,7.4,1,1,1,1,DHL,0.0,0,0.0,0,0,14.04,1,Legitimate,0
+TEST00078,CUSTX121806,44,2354,New,IN,Web Browser,Windows PC,Credit Card,Home & Kitchen,276.0,250.47,1.0,0,2023-02-01,2023-02-02,1.0,Arrived Late,12,5,41.7,0,1,0,1,DHL,0.0,0,0.0,4,3,3.67,1,Fraudulent Return,2
+TEST00079,CUSTX886267,26,302,New,IN,Web Browser,iPhone,Debit Card,Books,96.36,98.96,0.0,0,2022-06-05,2022-06-09,4.0,Item Not Received,49,6,12.2,0,1,1,1,DHL,0.0,0,0.0,0,0,4.54,1,Legitimate,0
+TEST00080,CUSTX799019,27,370,Gold,AU,Mobile App,Windows PC,PayPal,Shoes,120.74,91.59,0.0,1,2022-07-27,2022-08-23,,Wrong Item Sent,31,4,12.9,0,1,0,1,UPS,0.0,0,0.0,0,0,19.54,0,Legitimate,0
+TEST00081,CUSTX769399,23,1796,New,IN,Tablet App,MacBook,PayPal,Electronics,282.41,219.12,1.0,1,2022-11-14,2022-11-17,3.0,Defective/Broken,72,44,61.1,1,0,0,0,USPS,0.0,0,,2,4,4.04,0,Fraudulent Return,2
+TEST00082,CUSTX953331,31,229,Bronze,FR,Web Browser,MacBook,PayPal,Toys,402.99,302.27,1.0,0,2023-09-05,2023-09-22,17.0,Changed Mind,77,9,11.7,0,1,0,1,DHL,0.0,0,0.0,0,0,70.26,0,Legitimate,0
+TEST00083,CUSTX258332,42,787,Gold,IN,Tablet App,MacBook,Debit Card,Clothing,489.76,310.42,1.0,0,2024-01-07,2024-01-17,10.0,Found Better Price,22,3,13.6,0,1,0,1,UPS,0.0,0,0.0,0,0,33.83,0,Legitimate,0
+TEST00084,CUSTX916125,52,844,Silver,US,Mobile App,Android,Debit Card,Clothing,180.71,147.0,0.0,1,2022-06-07,2022-07-15,38.0,Not As Described,6,3,50.0,1,1,0,0,DHL,0.0,0,0.0,5,1,1.63,1,Wardrobing,3
+TEST00085,CUSTX353222,33,1703,Silver,CA,Mobile App,Android,Credit Card,Books,232.91,150.61,1.0,1,2023-12-15,2023-12-17,2.0,Too Large,6,1,16.7,0,1,1,1,USPS,0.0,0,0.0,0,0,49.89,0,Legitimate,0
+TEST00086,CUSTX438884,18,759,,FR,Tablet App,Windows PC,Credit Card,Sports,89.4,89.83,0.0,0,2022-06-24,2022-07-04,10.0,Defective/Broken,63,7,11.1,0,0,1,1,DHL,0.0,0,0.0,0,0,8.74,0,Legitimate,0
+TEST00087,CUSTX822045,50,744,Silver,UK,Web Browser,Android,Crypto,Books,226.94,216.37,1.0,1,2022-07-16,2022-07-20,4.0,Gift Duplicate,48,4,8.3,0,1,1,1,DHL,0.0,0,0.0,0,0,56.28,1,Legitimate,0
+TEST00088,CUSTX238873,48,2330,Silver,DE,Tablet App,iPad,Buy Now Pay Later,Books,218.4,189.56,1.0,0,2023-05-06,2023-06-04,29.0,Found Better Price,61,6,9.8,1,1,1,1,FedEx,0.0,0,0.0,0,0,29.53,1,Legitimate,0
+TEST00089,CUSTX365695,52,866,Bronze,FR,Web Browser,Windows PC,Credit Card,Clothing,157.95,137.36,0.0,1,2022-09-25,2022-10-21,26.0,Quality Issue,42,4,9.5,0,0,1,1,DHL,0.0,0,0.0,0,0,26.48,0,Legitimate,0
+TEST00090,CUSTX377873,32,1414,New,US,Web Browser,Windows PC,Gift Card,Clothing,128.75,131.36,0.0,0,2023-09-29,2023-10-03,4.0,Found Better Price,26,9,34.6,1,1,0,0,FedEx,0.0,0,0.0,6,2,10.88,1,Policy Abuser,1
+TEST00091,CUSTX109088,69,926,Silver,AU,Tablet App,iPhone,Credit Card,Home & Kitchen,114.64,125.69,0.0,0,2023-03-20,2023-04-02,13.0,Defective/Broken,24,17,70.8,1,1,0,1,USPS,1.0,0,1.0,5,2,5.57,0,Policy Abuser,1
+TEST00092,CUSTX347473,54,66,New,FR,Mobile App,Windows PC,PayPal,Electronics,147.86,,0.0,0,2023-03-17,2023-03-19,2.0,Accidental Order,37,5,13.5,0,1,0,1,FedEx,0.0,0,0.0,1,1,0.95,1,Legitimate,0
+TEST00093,CUSTX877361,49,314,Bronze,DE,Mobile App,Android,Debit Card,Clothing,276.36,251.0,,0,2023-05-18,2023-05-27,9.0,Arrived Late,27,3,11.1,0,1,0,1,FedEx,0.0,0,0.0,0,1,62.32,0,Legitimate,0
+TEST00094,CUSTX125509,31,1852,Gold,AU,Web Browser,Android,Credit Card,Toys,223.34,227.09,1.0,0,2023-06-25,2023-07-11,16.0,Found Better Price,40,2,5.0,0,1,0,1,UPS,0.0,0,0.0,0,0,14.38,0,Legitimate,0
+TEST00095,CUSTX198754,39,865,Bronze,CA,Tablet App,Windows PC,Buy Now Pay Later,Home & Kitchen,98.24,108.97,0.0,0,2023-07-01,2023-07-20,19.0,Found Better Price,27,0,0.0,0,1,0,1,DHL,0.0,0,0.0,0,0,17.48,1,Legitimate,0
+TEST00096,CUSTX100893,19,88,Platinum,IN,Tablet App,MacBook,Buy Now Pay Later,Home & Kitchen,62.4,59.88,0.0,1,2023-06-19,2023-06-22,3.0,Defective/Broken,66,3,4.5,0,1,1,1,USPS,0.0,0,0.0,0,0,34.63,0,Legitimate,0
+TEST00097,CUSTX173070,62,2260,Silver,FR,Web Browser,Android,Debit Card,Toys,214.51,168.94,1.0,1,2023-07-29,2023-08-10,12.0,Item Not Received,32,4,12.5,0,1,1,1,DHL,0.0,0,0.0,1,1,6.06,0,Legitimate,0
+TEST00098,CUSTX974134,41,2298,Silver,UK,Mobile App,iPad,Debit Card,Electronics,261.37,215.95,1.0,0,2022-10-25,2022-11-13,19.0,Quality Issue,60,2,3.3,0,1,1,1,DHL,,0,0.0,1,0,2.57,1,Legitimate,0
+TEST00099,CUSTX223209,35,1634,Bronze,FR,Tablet App,iPad,Credit Card,Sports,497.44,432.39,1.0,0,2022-10-14,2022-11-02,19.0,Changed Mind,41,2,4.9,0,1,0,1,UPS,0.0,0,0.0,0,1,18.24,0,Legitimate,0
+TEST00100,CUSTX390087,49,968,Gold,DE,Web Browser,Android,Gift Card,Clothing,643.33,528.49,1.0,0,2022-11-17,2022-12-23,36.0,Arrived Late,29,10,34.5,1,1,0,1,USPS,0.0,0,,4,0,5.29,0,Wardrobing,3
+TEST00101,CUSTX322316,31,1532,New,CA,Mobile App,Android,PayPal,Books,116.52,126.03,0.0,0,2022-08-25,2022-09-02,8.0,Wrong Item Sent,45,3,6.7,0,1,1,1,USPS,0.0,0,0.0,0,1,63.98,0,Legitimate,0
+TEST00102,CUSTX294980,31,2012,Bronze,IN,Web Browser,Android,Credit Card,Sports,118.94,102.92,0.0,1,2022-07-14,2022-07-24,10.0,Too Large,53,3,5.7,0,1,1,1,UPS,0.0,0,0.0,0,0,10.83,1,Legitimate,0
+TEST00103,CUSTX972702,38,269,Bronze,IN,Tablet App,Android,Gift Card,Beauty,117.93,,0.0,0,2022-08-17,2022-08-24,7.0,Wrong Item Sent,32,15,46.9,0,1,1,1,USPS,0.0,0,0.0,2,4,11.32,0,Policy Abuser,1
+TEST00104,CUSTX715874,46,153,New,IN,Web Browser,MacBook,Gift Card,Beauty,122.59,109.68,0.0,0,2024-01-14,2024-01-16,2.0,Item Not Received,7,0,0.0,0,0,0,1,USPS,0.0,0,0.0,1,1,34.55,0,Legitimate,0
+TEST00105,CUSTX756888,69,551,,CA,Tablet App,Android,Gift Card,Shoes,143.84,154.99,0.0,1,2022-09-09,2022-09-28,19.0,Too Large,78,11,14.1,0,1,1,1,UPS,0.0,0,0.0,0,0,52.8,0,Legitimate,0
+TEST00106,CUSTX152572,40,1976,Silver,CA,Mobile App,MacBook,Crypto,Beauty,89.36,81.07,0.0,0,2023-09-25,2023-10-31,36.0,Too Small,18,5,27.8,1,1,0,1,USPS,0.0,0,0.0,4,4,,1,Wardrobing,3
+TEST00107,CUSTX345853,28,192,New,DE,Web Browser,Windows PC,Credit Card,Books,183.24,,0.0,0,2022-06-10,2022-07-05,25.0,Changed Mind,15,1,6.7,0,1,0,1,USPS,0.0,0,0.0,0,0,61.48,0,Legitimate,0
+TEST00108,CUSTX528320,40,1553,Bronze,FR,Mobile App,MacBook,Debit Card,Beauty,150.66,,0.0,0,2023-06-04,2023-06-21,,Gift Duplicate,49,2,4.1,0,1,0,1,UPS,0.0,0,0.0,0,1,20.3,0,Legitimate,0
+TEST00109,CUSTX829039,19,2219,Bronze,IN,Web Browser,iPad,Crypto,Electronics,183.48,139.53,0.0,0,2023-03-09,2023-04-04,26.0,Wrong Item Sent,6,1,16.7,0,1,1,1,UPS,,0,0.0,0,1,59.46,0,Legitimate,0
+TEST00110,CUSTX696983,43,1290,Bronze,AU,Tablet App,iPad,Crypto,Jewelry,226.69,171.84,1.0,0,2023-10-19,2023-10-23,4.0,Found Better Price,84,11,13.1,1,1,0,1,UPS,0.0,0,0.0,2,1,73.89,0,Legitimate,0
+TEST00111,CUSTX158702,28,788,Bronze,FR,Tablet App,iPad,Credit Card,Home & Kitchen,131.88,102.53,0.0,0,2023-12-06,2023-12-19,,Changed Mind,27,2,7.4,0,1,1,1,UPS,0.0,0,0.0,0,0,18.14,0,Legitimate,0
+TEST00112,CUSTX743424,23,173,Silver,CA,Tablet App,Windows PC,Buy Now Pay Later,Clothing,101.44,99.47,,0,2023-08-25,2023-09-04,10.0,Too Small,75,41,54.7,1,0,0,1,FedEx,0.0,0,1.0,3,2,9.27,1,Policy Abuser,1
+TEST00113,CUSTX156915,70,1178,Platinum,UK,Mobile App,iPhone,Gift Card,Jewelry,82.14,71.09,0.0,1,2023-03-08,2023-03-20,12.0,Defective/Broken,15,1,6.7,1,1,0,1,UPS,0.0,0,0.0,0,0,41.5,1,Legitimate,0
+TEST00114,CUSTX749142,65,555,Bronze,DE,Web Browser,iPhone,Buy Now Pay Later,Sports,269.95,287.42,1.0,0,2022-12-12,2022-12-17,,Too Large,50,16,32.0,0,1,0,0,DHL,1.0,0,,1,4,3.49,1,Fraudulent Return,2
+TEST00115,CUSTX541791,41,1637,Gold,AU,Web Browser,MacBook,Debit Card,Shoes,168.66,161.92,0.0,0,2023-04-25,2023-06-01,37.0,Gift Duplicate,19,8,42.1,1,1,0,1,UPS,0.0,0,0.0,3,2,2.47,0,Wardrobing,3
+TEST00116,CUSTX585347,19,1543,New,IN,Web Browser,iPhone,Credit Card,Toys,64.75,49.28,0.0,0,2022-11-26,2022-12-24,28.0,Too Large,27,13,48.1,1,1,0,1,UPS,0.0,0,1.0,4,7,22.22,0,Policy Abuser,1
+TEST00117,CUSTX825126,43,1401,Gold,AU,Mobile App,Android,Gift Card,Beauty,45.52,45.87,0.0,0,2023-04-08,2023-04-24,16.0,Arrived Late,8,1,12.5,0,0,0,1,USPS,0.0,0,0.0,0,0,26.27,1,Legitimate,0
+TEST00118,CUSTX916925,19,178,Silver,CA,Web Browser,Android,Crypto,Jewelry,78.47,,0.0,0,2023-02-02,2023-02-05,3.0,Wrong Item Sent,48,28,58.3,1,1,1,1,FedEx,0.0,0,0.0,7,4,58.21,1,Policy Abuser,1
+TEST00119,CUSTX187685,64,1682,New,CA,Tablet App,MacBook,Credit Card,Clothing,150.97,131.36,0.0,0,2022-08-10,2022-09-08,29.0,Accidental Order,80,7,8.8,0,1,1,1,DHL,,0,0.0,0,0,18.77,0,Legitimate,0
+TEST00120,CUSTX642883,65,442,Silver,DE,Web Browser,Android,Buy Now Pay Later,Clothing,194.06,,0.0,0,2023-08-02,2023-08-10,8.0,Too Small,6,2,33.3,1,1,0,1,USPS,0.0,0,0.0,4,1,57.76,0,Policy Abuser,1
+TEST00121,CUSTX755970,65,1088,Silver,CA,Tablet App,Android,Gift Card,Beauty,82.82,72.38,0.0,0,2023-12-28,2024-01-11,14.0,Quality Issue,51,0,0.0,0,1,0,1,UPS,0.0,0,0.0,0,1,6.58,0,Legitimate,0
+TEST00122,CUSTX158749,28,188,Bronze,FR,Tablet App,iPhone,PayPal,Electronics,531.31,489.92,1.0,0,2022-11-03,2022-11-28,25.0,Gift Duplicate,78,3,3.8,0,1,0,1,DHL,0.0,0,0.0,0,0,45.17,0,Legitimate,0
+TEST00123,CUSTX915598,47,104,New,IN,Tablet App,MacBook,Buy Now Pay Later,Clothing,349.15,348.56,1.0,0,2023-10-08,2023-11-08,31.0,Quality Issue,52,17,32.7,1,0,1,1,FedEx,0.0,0,0.0,0,0,,0,Wardrobing,3
+TEST00124,CUSTX849086,47,458,New,IN,Mobile App,iPhone,Credit Card,Home & Kitchen,154.11,135.07,0.0,0,2023-02-22,2023-02-25,3.0,Found Better Price,64,9,14.1,0,1,0,1,USPS,0.0,0,0.0,1,0,15.65,0,Legitimate,0
+TEST00125,CUSTX798809,34,748,Silver,CA,Web Browser,iPad,Crypto,Jewelry,445.04,,1.0,1,2023-04-10,2023-04-15,5.0,Found Better Price,82,51,62.2,0,1,1,0,FedEx,0.0,1,0.0,2,3,1.75,0,Fraudulent Return,2
+TEST00126,CUSTX331317,67,1939,Bronze,UK,Web Browser,MacBook,Credit Card,Electronics,103.52,97.67,0.0,0,2023-06-12,2023-06-28,16.0,Arrived Late,18,1,5.6,0,1,0,1,UPS,0.0,0,0.0,0,0,61.81,0,Legitimate,0
+TEST00127,CUSTX605417,23,2262,Bronze,FR,Mobile App,iPhone,Debit Card,Clothing,335.68,317.3,1.0,0,2023-11-30,2023-12-25,25.0,Quality Issue,59,21,35.6,0,0,0,1,UPS,0.0,0,1.0,3,2,46.57,0,Policy Abuser,1
+TEST00128,CUSTX513276,64,1590,Gold,IN,Web Browser,MacBook,Buy Now Pay Later,Jewelry,526.06,667.36,1.0,0,2023-02-24,2023-02-25,1.0,Not As Described,58,33,56.9,1,1,1,0,UPS,0.0,1,1.0,5,3,1.82,0,Fraudulent Return,2
+TEST00129,CUSTX878261,33,1544,Bronze,AU,Tablet App,Windows PC,Crypto,Electronics,605.62,633.41,1.0,0,2023-02-14,2023-03-31,45.0,Too Small,57,16,28.1,1,1,0,1,USPS,0.0,0,0.0,3,3,0.76,1,Wardrobing,3
+TEST00130,CUSTX714948,30,5,Silver,DE,Web Browser,Windows PC,Gift Card,Toys,254.42,212.95,1.0,0,2023-03-13,2023-03-21,8.0,Too Small,84,3,3.6,0,0,1,1,UPS,0.0,0,0.0,1,0,24.41,0,Legitimate,0
+TEST00131,CUSTX951449,63,1862,Silver,UK,Mobile App,Android,Credit Card,Home & Kitchen,120.77,115.16,0.0,0,2023-09-18,2023-10-02,14.0,Quality Issue,58,1,1.7,0,1,0,1,UPS,0.0,0,0.0,0,0,51.18,0,Legitimate,0
+TEST00132,CUSTX373280,21,1688,Bronze,AU,Web Browser,iPhone,Debit Card,Clothing,39.06,36.83,0.0,0,2023-02-14,2023-02-21,7.0,Quality Issue,74,2,2.7,0,1,0,1,FedEx,0.0,0,,1,0,24.06,0,Legitimate,0
+TEST00133,CUSTX114444,43,1086,Bronze,US,Mobile App,iPad,Gift Card,Shoes,70.51,54.71,0.0,0,2022-06-01,2022-06-23,22.0,Gift Duplicate,15,2,13.3,0,0,0,1,DHL,0.0,0,0.0,0,0,55.9,0,Legitimate,0
+TEST00134,CUSTX375832,70,88,Bronze,US,Mobile App,Android,Credit Card,Clothing,370.21,273.0,1.0,1,2023-02-25,2023-03-11,14.0,Item Not Received,70,55,78.6,0,0,1,1,UPS,0.0,0,1.0,4,4,39.48,0,Policy Abuser,1
+TEST00135,CUSTX166478,36,1176,New,AU,Web Browser,Android,PayPal,Electronics,170.14,210.56,0.0,1,2022-09-09,2022-10-09,30.0,Found Better Price,40,1,2.5,0,1,0,1,FedEx,0.0,0,0.0,0,0,17.98,0,Legitimate,0
+TEST00136,CUSTX218084,33,1596,Bronze,US,Web Browser,iPhone,Gift Card,Jewelry,103.2,89.1,0.0,1,2022-12-26,2023-01-08,13.0,Not As Described,24,17,70.8,1,0,0,1,UPS,0.0,0,0.0,5,5,51.62,0,Policy Abuser,1
+TEST00137,CUSTX778178,32,1928,Bronze,IN,Mobile App,iPad,Buy Now Pay Later,Books,252.18,249.75,1.0,0,2022-07-20,2022-07-22,2.0,Found Better Price,42,3,7.1,0,1,0,1,UPS,0.0,0,0.0,1,0,36.18,0,Legitimate,0
+TEST00138,CUSTX492621,39,1448,Bronze,CA,Tablet App,iPad,Crypto,Home & Kitchen,135.59,129.44,0.0,0,2023-03-02,2023-03-23,21.0,Defective/Broken,42,5,11.9,1,1,0,1,UPS,0.0,0,0.0,1,0,35.86,0,Legitimate,0
+TEST00139,CUSTX839931,26,39,Bronze,UK,Mobile App,MacBook,Gift Card,Beauty,105.46,94.61,,0,2022-08-13,2022-08-16,,Too Large,71,4,5.6,1,1,1,1,UPS,0.0,0,0.0,0,1,7.02,1,Legitimate,0
+TEST00140,CUSTX671800,36,1084,New,FR,Tablet App,MacBook,Crypto,Electronics,128.05,119.32,0.0,0,2023-12-03,2023-12-10,7.0,Accidental Order,58,1,1.7,0,1,1,1,UPS,0.0,0,0.0,2,1,,1,Legitimate,0
+TEST00141,CUSTX901373,27,2211,Silver,UK,Tablet App,iPhone,PayPal,Clothing,212.81,183.97,1.0,0,2022-11-21,2022-12-12,21.0,Found Better Price,56,4,7.1,1,1,0,1,USPS,0.0,0,0.0,2,0,22.99,0,Legitimate,0
+TEST00142,CUSTX325818,43,1578,Bronze,AU,Mobile App,iPad,Gift Card,Beauty,480.27,381.63,,1,2022-11-09,2022-12-18,39.0,Too Small,63,31,49.2,1,1,0,1,USPS,0.0,0,0.0,4,3,1.48,0,Wardrobing,3
+TEST00143,CUSTX656041,50,1434,New,IN,Web Browser,MacBook,Gift Card,Books,310.8,234.36,1.0,0,2022-06-19,2022-07-11,22.0,Found Better Price,52,2,3.8,0,1,0,1,UPS,0.0,0,0.0,0,0,17.18,0,Legitimate,0
+TEST00144,CUSTX417868,47,1539,Bronze,FR,Mobile App,MacBook,Gift Card,Clothing,915.85,684.15,1.0,1,2024-01-20,2024-03-03,43.0,Arrived Late,33,12,36.4,1,0,0,1,FedEx,0.0,0,0.0,2,6,2.82,0,Wardrobing,3
+TEST00145,CUSTX312820,28,919,New,UK,Mobile App,iPad,Buy Now Pay Later,Shoes,464.25,327.64,1.0,1,2023-06-04,2023-06-17,13.0,Accidental Order,30,0,0.0,0,1,1,1,DHL,0.0,0,0.0,0,0,12.48,0,Legitimate,0
+TEST00146,CUSTX561658,70,1559,Bronze,DE,Web Browser,MacBook,Crypto,Jewelry,268.79,231.81,1.0,0,2022-11-18,2022-11-22,4.0,Not As Described,18,2,11.1,0,0,1,0,FedEx,1.0,1,0.0,2,1,2.12,0,Fraudulent Return,2
+TEST00147,CUSTX910762,52,1516,Gold,AU,Web Browser,iPhone,Gift Card,Clothing,113.55,101.2,0.0,0,2023-07-19,2023-08-13,25.0,Wrong Item Sent,6,0,0.0,0,1,1,1,DHL,0.0,0,0.0,2,1,7.7,0,Legitimate,0
+TEST00148,CUSTX978921,27,750,New,IN,Web Browser,MacBook,PayPal,Sports,86.01,69.97,0.0,0,2023-04-01,2023-04-17,16.0,Quality Issue,49,0,0.0,1,1,0,1,UPS,,0,0.0,0,2,23.82,0,Legitimate,0
+TEST00149,CUSTX537227,67,1254,Bronze,US,Mobile App,Android,Debit Card,Beauty,49.29,40.74,0.0,0,2024-01-16,2024-02-05,20.0,Item Not Received,84,4,4.8,1,1,0,1,DHL,1.0,0,0.0,0,0,42.13,0,Legitimate,0
+TEST00150,CUSTX647574,29,1705,New,CA,Tablet App,Windows PC,Buy Now Pay Later,Home & Kitchen,140.21,134.78,0.0,0,2023-08-21,2023-09-16,26.0,Wrong Item Sent,75,0,0.0,0,0,1,1,FedEx,0.0,0,0.0,0,0,9.97,1,Legitimate,0
+TEST00151,CUSTX546111,23,863,New,FR,Mobile App,Windows PC,PayPal,Electronics,95.75,79.05,0.0,1,2022-08-13,2022-08-18,5.0,Too Large,10,1,10.0,1,1,0,1,UPS,0.0,0,0.0,1,0,41.19,1,Legitimate,0
+TEST00152,CUSTX531373,52,156,Bronze,US,Tablet App,iPhone,Gift Card,Sports,72.01,73.86,0.0,0,2022-07-26,2022-08-23,28.0,Too Small,57,25,43.9,1,1,0,0,FedEx,0.0,0,0.0,0,8,40.39,0,Policy Abuser,1
+TEST00153,CUSTX870926,34,1259,Bronze,IN,Mobile App,iPhone,Crypto,Books,74.81,74.31,0.0,0,2023-04-29,2023-05-28,29.0,Found Better Price,54,24,44.4,1,0,0,1,USPS,0.0,0,0.0,1,3,32.75,1,Policy Abuser,1
+TEST00154,CUSTX670764,63,2160,,DE,Web Browser,iPhone,Credit Card,Books,216.9,220.07,1.0,0,2023-09-20,2023-09-23,3.0,Accidental Order,8,1,12.5,0,1,0,1,FedEx,0.0,0,0.0,1,1,7.38,0,Legitimate,0
+TEST00155,CUSTX663854,52,1949,Platinum,UK,Mobile App,iPhone,Debit Card,Shoes,512.91,409.5,1.0,0,2023-06-30,2023-08-18,49.0,Too Large,47,23,48.9,1,1,1,1,FedEx,0.0,0,0.0,2,1,3.18,0,Wardrobing,3
+TEST00156,CUSTX314187,20,1948,New,CA,Web Browser,iPhone,PayPal,Home & Kitchen,82.43,72.64,0.0,0,2022-11-11,2022-12-08,27.0,Too Large,72,2,2.8,0,1,0,1,FedEx,0.0,0,0.0,0,1,13.09,0,Legitimate,0
+TEST00157,CUSTX369431,42,836,Platinum,US,Mobile App,Windows PC,Credit Card,Beauty,484.29,425.11,1.0,0,2023-08-11,2023-08-16,5.0,Too Small,61,2,3.3,0,1,0,1,USPS,0.0,0,0.0,0,0,35.59,0,Legitimate,0
+TEST00158,CUSTX964476,43,677,Gold,DE,Mobile App,Android,Crypto,Electronics,186.03,168.58,,1,2022-11-17,2022-12-16,29.0,Defective/Broken,17,0,0.0,0,1,0,1,DHL,0.0,0,0.0,0,1,52.12,1,Legitimate,0
+TEST00159,CUSTX151250,24,2304,Bronze,CA,Mobile App,iPhone,Crypto,Clothing,270.51,311.61,1.0,1,2023-07-15,2023-07-29,14.0,Gift Duplicate,78,7,9.0,1,1,0,1,USPS,0.0,0,0.0,0,1,,1,Legitimate,0
+TEST00160,CUSTX426266,19,422,Bronze,UK,Tablet App,Windows PC,Crypto,Clothing,383.38,399.2,1.0,0,2023-04-14,2023-05-11,27.0,Changed Mind,18,1,5.6,0,1,0,1,FedEx,0.0,0,0.0,0,0,53.76,1,Legitimate,0
+TEST00161,CUSTX438781,57,1134,Silver,DE,Mobile App,MacBook,Gift Card,Home & Kitchen,245.47,179.54,1.0,0,2023-10-17,2023-10-22,5.0,Defective/Broken,38,2,5.3,0,1,0,1,UPS,0.0,0,0.0,0,0,17.34,0,Legitimate,0
+TEST00162,CUSTX939470,58,618,,UK,Web Browser,Android,Debit Card,Sports,130.47,105.19,0.0,1,2023-12-07,2024-01-06,,Accidental Order,17,2,11.8,0,0,1,1,UPS,0.0,0,,1,0,56.49,0,Legitimate,0
+TEST00163,CUSTX317869,51,1695,Bronze,UK,Web Browser,iPhone,Crypto,Electronics,76.56,76.27,0.0,1,2023-05-08,2023-05-11,3.0,Too Large,78,5,6.4,0,0,0,1,UPS,,0,0.0,0,1,,1,Legitimate,0
+TEST00164,CUSTX646925,36,1838,Silver,US,Web Browser,Android,Debit Card,Beauty,231.5,209.35,1.0,1,2023-11-10,2023-11-12,2.0,Gift Duplicate,40,2,5.0,1,1,0,1,FedEx,0.0,0,0.0,0,2,,0,Legitimate,0
+TEST00165,CUSTX815331,60,398,Gold,US,Tablet App,iPhone,Crypto,Electronics,76.86,81.44,0.0,1,2023-11-30,2023-12-06,6.0,Defective/Broken,62,32,51.6,1,0,0,1,FedEx,0.0,0,0.0,4,5,36.13,1,Policy Abuser,1
+TEST00166,CUSTX361988,27,310,Platinum,IN,Tablet App,iPhone,Credit Card,Sports,171.29,134.63,0.0,1,2022-06-04,2022-07-03,,Found Better Price,49,30,61.2,0,0,0,1,UPS,,0,,4,3,,1,Policy Abuser,1
+TEST00167,CUSTX222636,54,1916,New,UK,Mobile App,iPad,Buy Now Pay Later,Books,233.16,260.16,1.0,0,2023-11-14,2023-12-14,30.0,Arrived Late,53,3,5.7,0,1,0,1,FedEx,0.0,0,0.0,3,0,63.71,1,Legitimate,0
+TEST00168,CUSTX522990,54,1034,Bronze,AU,Mobile App,Android,PayPal,Toys,588.65,428.53,1.0,0,2023-10-07,2023-10-30,23.0,Changed Mind,9,7,77.8,1,0,0,1,USPS,0.0,0,0.0,3,6,58.29,1,Policy Abuser,1
+TEST00169,CUSTX762343,47,1539,Silver,FR,Tablet App,Android,Gift Card,Clothing,35.76,42.05,0.0,0,2023-08-31,2023-09-04,4.0,Accidental Order,60,6,10.0,0,1,0,1,FedEx,0.0,0,0.0,0,0,63.18,0,Legitimate,0
+TEST00170,CUSTX399579,35,1634,,CA,Web Browser,iPad,Buy Now Pay Later,Electronics,305.87,232.29,1.0,0,2023-10-07,2023-10-22,15.0,Defective/Broken,25,19,76.0,1,1,0,1,UPS,0.0,0,0.0,1,3,7.84,0,Policy Abuser,1
+TEST00171,CUSTX433377,61,1172,New,AU,Web Browser,Windows PC,Crypto,Jewelry,202.75,,,1,2022-12-17,2022-12-31,14.0,Arrived Late,51,0,0.0,1,1,0,1,FedEx,0.0,0,0.0,0,2,1.57,1,Legitimate,0
+TEST00172,CUSTX856699,41,1323,New,CA,Tablet App,iPhone,Credit Card,Clothing,162.51,122.49,0.0,0,2022-08-25,2022-08-29,4.0,Accidental Order,46,16,34.8,0,0,0,1,FedEx,,0,1.0,2,5,3.75,0,Policy Abuser,1
+TEST00173,CUSTX305355,47,52,Bronze,CA,Mobile App,Android,Buy Now Pay Later,Toys,209.71,,,0,2022-11-08,2022-11-12,4.0,Found Better Price,12,3,25.0,1,0,1,1,UPS,0.0,1,0.0,3,3,3.39,0,Fraudulent Return,2
+TEST00174,CUSTX447000,38,118,Silver,FR,Tablet App,Windows PC,Buy Now Pay Later,Shoes,332.16,289.49,1.0,0,2022-11-26,2022-11-28,2.0,Too Small,24,10,41.7,1,0,1,0,FedEx,,1,0.0,1,3,3.43,0,Fraudulent Return,2
+TEST00175,CUSTX599420,26,1275,Bronze,US,Mobile App,Android,Buy Now Pay Later,Toys,131.98,119.43,0.0,0,2023-05-08,2023-05-11,3.0,Found Better Price,53,7,13.2,0,1,1,1,DHL,0.0,0,0.0,4,3,61.99,1,Legitimate,0
+TEST00176,CUSTX483279,39,1134,New,AU,Tablet App,iPad,Buy Now Pay Later,Electronics,231.29,189.91,1.0,0,2023-10-08,2023-10-12,4.0,Accidental Order,85,11,12.9,1,1,0,1,FedEx,0.0,0,0.0,0,0,44.69,0,Legitimate,0
+TEST00177,CUSTX631528,25,834,New,UK,Mobile App,Windows PC,Credit Card,Sports,164.82,132.47,0.0,0,2022-11-21,2022-12-18,27.0,Not As Described,6,0,0.0,0,1,1,0,UPS,1.0,0,0.0,0,1,32.25,0,Legitimate,0
+TEST00178,CUSTX225642,46,1383,New,FR,Tablet App,MacBook,Buy Now Pay Later,Beauty,82.85,66.76,0.0,0,2023-01-16,2023-01-22,6.0,Not As Described,83,5,6.0,1,1,0,1,USPS,0.0,0,0.0,0,1,67.49,1,Legitimate,0
+TEST00179,CUSTX399756,51,779,Bronze,AU,Web Browser,MacBook,Buy Now Pay Later,Home & Kitchen,217.91,236.49,1.0,1,2022-11-20,2022-11-25,,Not As Described,13,5,38.5,1,1,1,1,USPS,,0,0.0,6,2,2.44,1,Fraudulent Return,2
+TEST00180,CUSTX514183,69,865,Silver,IN,Tablet App,MacBook,PayPal,Beauty,155.08,147.44,0.0,0,2023-08-16,2023-08-19,3.0,Accidental Order,32,3,9.4,0,1,1,1,FedEx,0.0,0,0.0,1,0,57.52,1,Legitimate,0
+TEST00181,CUSTX980992,42,2412,Bronze,UK,Mobile App,iPhone,Debit Card,Shoes,60.77,61.47,0.0,1,2022-08-29,2022-08-31,2.0,Quality Issue,54,4,7.4,0,1,1,1,UPS,1.0,0,,0,0,41.93,0,Legitimate,0
+TEST00182,CUSTX380438,30,1131,Bronze,FR,Tablet App,iPad,PayPal,Sports,62.03,57.96,0.0,1,2022-09-02,2022-09-15,13.0,Too Large,50,30,60.0,1,0,0,1,FedEx,0.0,0,1.0,0,2,69.37,0,Policy Abuser,1
+TEST00183,CUSTX742090,31,239,New,UK,Mobile App,Windows PC,PayPal,Electronics,109.95,,0.0,0,2023-03-17,2023-03-24,7.0,Item Not Received,81,65,80.2,1,0,1,1,USPS,0.0,0,1.0,0,4,22.91,0,Policy Abuser,1
+TEST00184,CUSTX991925,52,330,Gold,DE,Tablet App,iPad,Crypto,Jewelry,637.25,506.64,1.0,0,2023-12-21,2023-12-24,3.0,Accidental Order,32,21,65.6,0,1,1,0,UPS,1.0,0,,2,4,2.85,0,Fraudulent Return,2
+TEST00185,CUSTX335283,39,172,Bronze,CA,Web Browser,iPad,Debit Card,Electronics,187.84,185.95,0.0,0,2023-05-14,2023-06-13,30.0,Quality Issue,65,1,1.5,0,1,1,1,DHL,0.0,0,0.0,0,0,72.59,0,Legitimate,0
+TEST00186,CUSTX524850,47,871,Silver,UK,Mobile App,iPhone,Credit Card,Sports,125.98,124.23,0.0,0,2023-10-15,2023-10-19,4.0,Arrived Late,27,14,51.9,1,0,0,1,FedEx,0.0,0,0.0,2,5,16.89,0,Policy Abuser,1
+TEST00187,CUSTX514096,60,1160,Bronze,CA,Mobile App,iPad,Buy Now Pay Later,Shoes,114.0,84.39,0.0,1,2023-08-30,2023-09-27,28.0,Changed Mind,10,1,10.0,0,1,0,1,UPS,0.0,0,0.0,1,1,33.15,1,Legitimate,0
+TEST00188,CUSTX455496,24,1167,New,UK,Mobile App,iPhone,PayPal,Clothing,131.66,138.65,0.0,0,2022-10-18,2022-10-25,7.0,Quality Issue,59,7,11.9,0,1,1,1,DHL,0.0,0,0.0,2,0,34.23,0,Legitimate,0
+TEST00189,CUSTX182358,55,2303,Silver,CA,Web Browser,Android,Gift Card,Electronics,163.19,133.68,0.0,0,2023-04-03,2023-04-05,,Wrong Item Sent,70,7,10.0,1,1,0,1,USPS,0.0,0,0.0,0,0,34.22,1,Legitimate,0
+TEST00190,CUSTX334905,52,1662,Gold,IN,Web Browser,MacBook,Buy Now Pay Later,Clothing,894.72,1181.13,1.0,0,2023-01-05,2023-01-09,4.0,Wrong Item Sent,76,1,1.3,1,1,0,0,FedEx,0.0,0,0.0,0,1,3.21,0,Fraudulent Return,2
+TEST00191,CUSTX158531,69,604,New,FR,Tablet App,MacBook,Credit Card,Home & Kitchen,173.76,153.33,0.0,0,2022-11-30,2022-12-24,24.0,Too Small,32,2,6.2,1,1,1,1,FedEx,0.0,0,0.0,0,0,37.93,0,Legitimate,0
+TEST00192,CUSTX351979,33,2159,New,US,Tablet App,iPad,Credit Card,Shoes,138.08,131.72,0.0,0,2023-12-20,2024-01-19,30.0,Too Large,25,3,12.0,1,0,1,1,USPS,,0,,0,1,42.11,0,Legitimate,0
+TEST00193,CUSTX416918,61,2369,Silver,IN,Web Browser,Windows PC,PayPal,Jewelry,224.72,218.73,1.0,1,2023-12-28,2024-01-24,,Too Large,6,1,16.7,1,0,0,1,DHL,0.0,0,0.0,0,0,12.43,0,Legitimate,0
+TEST00194,CUSTX109095,44,1789,Bronze,DE,Mobile App,Windows PC,Credit Card,Home & Kitchen,129.29,96.81,0.0,1,2022-11-30,2022-12-21,21.0,Wrong Item Sent,64,1,1.6,0,1,1,1,FedEx,0.0,0,0.0,0,1,20.15,0,Legitimate,0
+TEST00195,CUSTX686245,19,1772,New,AU,Tablet App,MacBook,Gift Card,Clothing,107.18,,0.0,1,2023-01-18,2023-02-06,19.0,Arrived Late,9,0,0.0,1,0,1,1,DHL,0.0,0,0.0,0,0,48.61,0,Legitimate,0
+TEST00196,CUSTX860290,18,919,Bronze,IN,Mobile App,iPhone,PayPal,Books,70.04,63.85,0.0,1,2023-11-14,2023-12-14,30.0,Too Small,25,3,12.0,0,1,0,1,FedEx,0.0,0,,0,0,71.3,0,Legitimate,0
+TEST00197,CUSTX614912,47,2287,Silver,CA,Mobile App,iPad,Credit Card,Electronics,214.32,220.92,1.0,0,2023-08-08,2023-09-01,24.0,Changed Mind,45,3,6.7,1,1,0,1,UPS,0.0,0,0.0,1,2,30.88,0,Legitimate,0
+TEST00198,CUSTX588418,58,2136,Gold,FR,Web Browser,Android,Buy Now Pay Later,Clothing,86.55,73.66,0.0,0,2023-04-24,2023-05-04,10.0,Not As Described,7,5,71.4,1,0,0,1,USPS,1.0,0,1.0,4,4,65.28,0,Policy Abuser,1
+TEST00199,CUSTX341132,38,98,Bronze,DE,Tablet App,iPhone,Buy Now Pay Later,Electronics,442.66,296.67,1.0,0,2023-10-05,2023-10-13,,Gift Duplicate,44,2,4.5,0,1,1,1,FedEx,0.0,0,,1,0,60.88,0,Legitimate,0
+TEST00200,CUSTX466526,34,1660,Bronze,AU,Mobile App,Windows PC,Buy Now Pay Later,Toys,322.8,318.61,1.0,0,2023-03-20,2023-04-01,12.0,Changed Mind,49,6,12.2,0,1,1,1,USPS,0.0,0,0.0,0,1,79.14,0,Legitimate,0
+TEST00201,CUSTX624393,50,303,Platinum,CA,Web Browser,iPhone,Buy Now Pay Later,Clothing,80.72,83.84,0.0,0,2023-03-24,2023-04-07,14.0,Changed Mind,65,0,0.0,0,0,0,1,UPS,,0,0.0,0,0,74.43,0,Legitimate,0
+TEST00202,CUSTX295685,62,2265,New,US,Web Browser,iPhone,Crypto,Beauty,69.24,57.72,0.0,0,2022-12-17,2023-01-08,22.0,Item Not Received,32,1,3.1,0,1,0,1,UPS,0.0,0,0.0,0,0,51.37,1,Legitimate,0
+TEST00203,CUSTX349468,50,1188,New,DE,Tablet App,MacBook,Debit Card,Clothing,533.28,475.85,1.0,0,2023-06-12,2023-08-02,51.0,Changed Mind,40,17,42.5,1,1,0,1,USPS,0.0,0,0.0,8,4,2.85,0,Wardrobing,3
+TEST00204,CUSTX317330,39,1808,Silver,CA,Tablet App,Android,Crypto,Toys,100.8,67.8,0.0,0,2023-07-26,2023-08-09,14.0,Found Better Price,18,14,77.8,1,1,0,1,DHL,0.0,0,0.0,7,4,55.22,0,Policy Abuser,1
+TEST00205,CUSTX859867,68,736,,FR,Tablet App,iPad,Buy Now Pay Later,Toys,220.8,241.11,1.0,0,2022-10-28,2022-10-30,2.0,Not As Described,62,33,53.2,0,0,1,0,USPS,0.0,0,1.0,0,1,1.82,0,Fraudulent Return,2
+TEST00206,CUSTX638796,28,1322,Gold,AU,Mobile App,iPad,Gift Card,Clothing,127.79,,0.0,1,2023-04-06,2023-04-16,10.0,Quality Issue,36,5,13.9,1,0,1,1,DHL,0.0,0,0.0,0,0,78.73,0,Legitimate,0
+TEST00207,CUSTX340223,29,1140,New,US,Mobile App,Android,Debit Card,Toys,304.8,285.1,1.0,0,2022-10-16,2022-11-03,18.0,Changed Mind,53,2,3.8,0,1,1,1,FedEx,0.0,0,0.0,0,0,66.0,1,Legitimate,0
+TEST00208,CUSTX111102,21,684,New,DE,Mobile App,Windows PC,Gift Card,Toys,89.62,79.56,0.0,0,2023-11-03,2023-11-10,7.0,Too Small,74,2,2.7,0,1,1,1,FedEx,0.0,0,0.0,0,1,57.92,0,Legitimate,0
+TEST00209,CUSTX582529,62,1240,Silver,AU,Web Browser,MacBook,Crypto,Beauty,229.88,,1.0,1,2023-05-11,2023-06-09,29.0,Too Large,62,3,4.8,1,1,1,1,USPS,0.0,0,0.0,0,0,66.11,0,Legitimate,0
+TEST00210,CUSTX106103,33,2389,Gold,CA,Web Browser,iPad,Buy Now Pay Later,Jewelry,117.91,112.11,0.0,0,2023-06-21,2023-06-23,2.0,Found Better Price,35,4,11.4,0,0,0,1,USPS,0.0,0,0.0,0,0,14.87,0,Legitimate,0
+TEST00211,CUSTX172736,56,73,Bronze,UK,Tablet App,iPad,Credit Card,Sports,366.83,354.58,1.0,0,2023-05-02,2023-05-15,13.0,Item Not Received,21,1,4.8,1,1,0,1,UPS,0.0,0,0.0,1,0,3.04,0,Legitimate,0
+TEST00212,CUSTX492774,38,1725,Bronze,CA,Web Browser,Windows PC,PayPal,Jewelry,274.79,286.51,1.0,0,2023-10-18,2023-11-05,18.0,Wrong Item Sent,14,2,14.3,0,1,1,1,UPS,0.0,0,0.0,0,2,28.59,1,Legitimate,0
+TEST00213,CUSTX981208,49,1355,New,AU,Tablet App,Android,Buy Now Pay Later,Jewelry,355.88,353.41,1.0,1,2023-07-01,2023-07-31,30.0,Item Not Received,81,2,2.5,1,1,0,1,DHL,0.0,0,0.0,0,1,17.96,0,Legitimate,0
+TEST00214,CUSTX838057,19,1164,Platinum,US,Tablet App,Windows PC,Debit Card,Toys,736.31,722.7,1.0,0,2023-07-07,2023-07-27,20.0,Arrived Late,44,6,13.6,0,0,0,1,DHL,1.0,0,0.0,1,2,3.64,1,Legitimate,0
+TEST00215,CUSTX173419,38,892,,IN,Mobile App,Android,Credit Card,Clothing,212.64,215.36,1.0,1,2023-08-29,2023-09-09,11.0,Item Not Received,23,3,13.0,1,0,0,1,USPS,,0,0.0,0,1,62.76,0,Legitimate,0
+TEST00216,CUSTX165332,61,1968,,CA,Mobile App,MacBook,PayPal,Jewelry,72.72,53.35,0.0,0,2022-06-19,2022-06-23,4.0,Item Not Received,58,8,13.8,0,1,0,1,DHL,0.0,0,0.0,0,0,56.37,0,Legitimate,0
+TEST00217,CUSTX278674,52,2421,New,FR,Tablet App,iPad,Credit Card,Jewelry,242.72,268.7,1.0,0,2023-11-24,2023-11-29,5.0,Quality Issue,80,11,13.8,1,1,0,1,DHL,0.0,0,0.0,0,1,28.22,0,Legitimate,0
+TEST00218,CUSTX252496,62,1959,Gold,UK,Tablet App,iPhone,Debit Card,Sports,143.43,126.85,0.0,0,2023-12-26,2024-01-10,15.0,Defective/Broken,67,9,13.4,0,1,1,1,USPS,0.0,0,0.0,0,1,57.17,0,Legitimate,0
+TEST00219,CUSTX684358,34,1510,Silver,UK,Tablet App,iPhone,PayPal,Jewelry,130.57,128.14,0.0,0,2023-01-20,2023-02-04,15.0,Wrong Item Sent,41,1,2.4,0,1,0,1,USPS,0.0,0,0.0,0,0,61.73,1,Legitimate,0
+TEST00220,CUSTX993385,46,404,Bronze,UK,Tablet App,iPad,Gift Card,Books,131.03,,0.0,0,2023-07-20,2023-08-07,18.0,Arrived Late,21,1,4.8,1,1,1,1,UPS,0.0,0,0.0,1,0,3.63,0,Legitimate,0
+TEST00221,CUSTX419543,52,1360,Bronze,FR,Tablet App,Windows PC,Crypto,Home & Kitchen,220.22,186.6,1.0,1,2022-08-08,2022-08-28,20.0,Found Better Price,73,10,13.7,1,1,0,1,FedEx,0.0,0,0.0,0,0,23.01,0,Legitimate,0
+TEST00222,CUSTX244655,24,55,Platinum,FR,Tablet App,MacBook,Gift Card,Clothing,130.3,79.89,0.0,0,2023-03-09,2023-03-17,8.0,Item Not Received,67,50,74.6,1,0,0,1,DHL,0.0,0,1.0,7,1,51.44,0,Policy Abuser,1
+TEST00223,CUSTX614650,59,1726,Bronze,AU,Tablet App,Windows PC,Gift Card,Clothing,601.83,,1.0,0,2022-10-17,2022-11-14,28.0,Changed Mind,15,1,6.7,1,1,0,1,FedEx,0.0,0,0.0,0,2,39.79,1,Legitimate,0
+TEST00224,CUSTX868815,31,2234,Platinum,US,Web Browser,Windows PC,Credit Card,Beauty,712.44,551.17,1.0,0,2023-06-07,2023-06-11,4.0,Gift Duplicate,22,5,22.7,1,0,0,0,USPS,0.0,0,1.0,1,2,0.55,0,Fraudulent Return,2
+TEST00225,CUSTX661121,66,2307,Gold,AU,Web Browser,Android,Buy Now Pay Later,Shoes,277.63,,1.0,0,2023-01-09,2023-02-22,44.0,Found Better Price,8,3,37.5,1,1,0,0,UPS,0.0,0,0.0,2,6,1.89,0,Wardrobing,3
+TEST00226,CUSTX911705,68,123,Gold,FR,Mobile App,iPhone,Gift Card,Sports,328.22,319.7,1.0,0,2023-04-19,2023-05-06,17.0,Too Small,13,7,53.8,1,0,0,1,UPS,0.0,0,,3,1,53.07,0,Policy Abuser,1
+TEST00227,CUSTX725912,67,1188,Silver,CA,Tablet App,Android,PayPal,Books,149.47,121.71,0.0,0,2023-06-28,2023-06-30,2.0,Too Small,78,23,29.5,0,1,0,0,FedEx,0.0,1,0.0,6,4,0.62,0,Fraudulent Return,2
+TEST00228,CUSTX575416,70,1382,Silver,US,Mobile App,Android,Crypto,Shoes,164.54,130.49,0.0,0,2022-06-26,2022-07-08,12.0,Quality Issue,30,12,40.0,1,0,0,1,FedEx,0.0,0,,4,1,62.05,0,Policy Abuser,1
+TEST00229,CUSTX597560,57,4,New,FR,Web Browser,iPhone,Crypto,Electronics,63.4,60.55,0.0,0,2023-01-25,2023-02-22,28.0,Quality Issue,47,3,6.4,0,1,0,1,USPS,,0,0.0,0,2,13.0,1,Legitimate,0
+TEST00230,CUSTX439722,31,2445,,FR,Web Browser,MacBook,Credit Card,Clothing,30.93,32.17,0.0,0,2022-08-13,2022-09-02,20.0,Wrong Item Sent,25,1,4.0,0,1,0,1,DHL,0.0,0,0.0,0,0,76.26,0,Legitimate,0
+TEST00231,CUSTX899551,64,116,Bronze,DE,Tablet App,Windows PC,Crypto,Beauty,233.74,213.54,1.0,0,2022-10-24,2022-11-01,8.0,Accidental Order,9,5,55.6,1,0,0,1,FedEx,1.0,0,0.0,3,6,,1,Policy Abuser,1
+TEST00232,CUSTX403791,31,652,,DE,Tablet App,MacBook,Debit Card,Sports,110.19,88.17,0.0,0,2023-02-18,2023-03-19,29.0,Item Not Received,83,8,9.6,1,1,1,1,UPS,0.0,0,0.0,0,1,25.16,0,Legitimate,0
+TEST00233,CUSTX379380,18,2270,Bronze,CA,Tablet App,Android,Buy Now Pay Later,Clothing,224.5,187.55,1.0,0,2023-03-06,2023-03-29,23.0,Defective/Broken,65,0,0.0,1,1,1,1,UPS,0.0,0,0.0,0,0,9.37,0,Legitimate,0
+TEST00234,CUSTX690293,42,1461,New,AU,Tablet App,iPad,Debit Card,Beauty,91.74,94.8,0.0,0,2023-09-14,2023-10-08,24.0,Accidental Order,48,7,14.6,0,0,0,1,USPS,0.0,0,0.0,1,0,72.37,0,Legitimate,0
+TEST00235,CUSTX356657,27,1810,New,FR,Web Browser,Android,Gift Card,Electronics,135.28,106.3,0.0,1,2022-09-25,2022-10-20,25.0,Wrong Item Sent,11,1,9.1,1,1,1,1,USPS,,0,0.0,0,1,21.17,0,Legitimate,0
+TEST00236,CUSTX423993,40,641,New,DE,Tablet App,Android,Credit Card,Jewelry,131.06,101.96,0.0,0,2023-01-12,2023-01-19,7.0,Found Better Price,54,7,13.0,1,0,0,1,DHL,0.0,0,0.0,0,0,,0,Legitimate,0
+TEST00237,CUSTX833936,68,1653,Silver,UK,Mobile App,iPad,Debit Card,Home & Kitchen,64.3,56.45,0.0,1,2022-09-30,2022-10-28,28.0,Quality Issue,66,53,80.3,0,1,0,1,FedEx,0.0,0,0.0,2,9,1.75,0,Policy Abuser,1
+TEST00238,CUSTX448313,65,1824,Platinum,UK,Mobile App,Windows PC,Crypto,Beauty,373.58,293.37,1.0,0,2023-08-06,2023-08-21,15.0,Accidental Order,26,4,15.4,1,0,0,1,FedEx,0.0,0,0.0,0,1,20.39,0,Legitimate,0
+TEST00239,CUSTX901889,55,1419,Silver,UK,Web Browser,MacBook,Debit Card,Toys,131.1,114.36,0.0,0,2022-11-30,2022-12-02,2.0,Quality Issue,36,15,41.7,1,1,1,0,FedEx,1.0,0,1.0,3,3,3.22,1,Fraudulent Return,2
+TEST00240,CUSTX338091,64,2476,New,US,Tablet App,iPhone,Credit Card,Electronics,177.03,173.94,1.0,0,2022-08-03,2022-09-02,30.0,Not As Described,19,1,5.3,1,1,0,1,USPS,0.0,0,0.0,1,0,20.62,0,Legitimate,0
+TEST00241,CUSTX896684,28,2346,Bronze,UK,Mobile App,iPhone,Gift Card,Books,531.34,383.98,1.0,0,2023-08-01,2023-08-24,23.0,Item Not Received,80,5,6.2,0,0,0,1,USPS,0.0,0,0.0,1,0,,0,Legitimate,0
+TEST00242,CUSTX897084,29,1560,Platinum,CA,Tablet App,Android,Debit Card,Shoes,69.62,,0.0,0,2023-04-08,2023-04-16,8.0,Item Not Received,71,1,1.4,0,1,1,1,FedEx,0.0,0,0.0,0,0,48.49,0,Legitimate,0
+TEST00243,CUSTX301363,19,1338,Gold,DE,Tablet App,MacBook,Gift Card,Books,193.86,134.96,0.0,0,2023-04-02,2023-05-02,30.0,Too Small,77,6,7.8,0,0,1,1,USPS,0.0,0,0.0,0,0,5.58,1,Legitimate,0
+TEST00244,CUSTX701016,62,1518,Bronze,US,Web Browser,Android,Buy Now Pay Later,Electronics,72.16,75.62,0.0,0,2023-08-27,2023-09-26,30.0,Accidental Order,32,26,81.2,1,0,0,1,USPS,0.0,0,0.0,3,4,42.33,0,Policy Abuser,1
+TEST00245,CUSTX133460,20,1297,New,DE,Tablet App,Android,Crypto,Books,41.21,33.7,0.0,1,2023-01-21,2023-01-22,1.0,Found Better Price,45,6,13.3,0,1,0,1,DHL,0.0,0,0.0,2,0,26.75,0,Legitimate,0
+TEST00246,CUSTX525249,21,1484,Bronze,US,Mobile App,iPhone,Credit Card,Shoes,171.91,,0.0,0,2023-04-09,2023-04-21,,Too Small,35,2,5.7,0,1,0,1,USPS,0.0,0,0.0,0,1,1.92,0,Legitimate,0
+TEST00247,CUSTX369839,34,809,Bronze,US,Tablet App,MacBook,Crypto,Home & Kitchen,102.19,116.88,0.0,0,2023-11-19,2023-12-07,18.0,Quality Issue,71,7,9.9,0,1,1,1,USPS,0.0,0,0.0,1,1,44.92,1,Legitimate,0
+TEST00248,CUSTX704654,66,887,Gold,CA,Mobile App,MacBook,Crypto,Clothing,80.4,68.69,0.0,1,2022-12-18,2022-12-20,2.0,Defective/Broken,13,1,7.7,0,0,0,1,UPS,0.0,0,0.0,0,1,62.48,0,Legitimate,0
+TEST00249,CUSTX898765,39,637,Bronze,IN,Web Browser,Android,Debit Card,Beauty,68.45,71.06,0.0,0,2022-10-02,2022-10-29,27.0,Found Better Price,27,1,3.7,0,1,1,1,DHL,0.0,0,0.0,0,0,33.74,0,Legitimate,0
+TEST00250,CUSTX629434,45,2086,,UK,Tablet App,MacBook,Debit Card,Toys,155.43,146.26,0.0,0,2023-07-12,2023-07-13,1.0,Item Not Received,66,49,74.2,1,0,0,1,DHL,0.0,0,0.0,2,5,22.65,0,Policy Abuser,1
+TEST00251,CUSTX267954,27,1791,,AU,Web Browser,MacBook,PayPal,Toys,181.8,146.39,0.0,1,2023-12-15,2024-02-06,53.0,Too Small,38,19,50.0,1,1,1,1,USPS,0.0,0,0.0,1,9,2.12,0,Wardrobing,3
+TEST00252,CUSTX504363,21,701,Silver,US,Web Browser,iPad,Debit Card,Sports,163.13,140.57,0.0,0,2023-03-01,2023-03-30,29.0,Too Small,38,0,0.0,0,0,1,1,USPS,0.0,0,0.0,0,1,18.69,0,Legitimate,0
+TEST00253,CUSTX321049,68,1288,,UK,Web Browser,iPhone,Gift Card,Home & Kitchen,83.4,68.36,0.0,0,2022-10-23,2022-11-20,,Quality Issue,53,5,9.4,0,0,1,1,UPS,0.0,0,0.0,0,0,55.47,0,Legitimate,0
+TEST00254,CUSTX200968,25,643,New,IN,Web Browser,MacBook,Debit Card,Home & Kitchen,190.21,206.32,0.0,0,2023-08-20,2023-08-24,4.0,Quality Issue,80,9,11.2,0,1,0,1,DHL,0.0,0,0.0,1,0,48.27,1,Legitimate,0
+TEST00255,CUSTX415375,51,1802,Silver,UK,Mobile App,iPhone,PayPal,Electronics,30.95,27.45,0.0,1,2023-09-20,2023-10-19,29.0,Gift Duplicate,20,1,5.0,1,1,1,1,UPS,0.0,0,0.0,0,0,42.68,0,Legitimate,0
+TEST00256,CUSTX469446,63,1341,New,CA,Web Browser,MacBook,Buy Now Pay Later,Books,152.22,146.54,0.0,0,2022-07-07,2022-07-18,11.0,Gift Duplicate,11,1,9.1,1,1,1,1,UPS,0.0,0,0.0,0,1,18.8,0,Legitimate,0
+TEST00257,CUSTX441241,18,2312,New,IN,Web Browser,iPhone,Crypto,Beauty,462.38,518.23,1.0,0,2023-04-07,2023-04-12,5.0,Wrong Item Sent,31,19,61.3,1,1,0,1,UPS,1.0,1,0.0,3,3,1.38,1,Fraudulent Return,2
+TEST00258,CUSTX511189,44,1723,Bronze,CA,Tablet App,Windows PC,Credit Card,Beauty,111.14,79.23,0.0,0,2023-02-09,2023-02-19,10.0,Too Large,27,4,14.8,1,1,0,1,UPS,0.0,0,0.0,1,1,59.15,1,Legitimate,0
+TEST00259,CUSTX580703,26,579,Bronze,US,Web Browser,iPhone,PayPal,Beauty,161.59,155.62,0.0,0,2023-01-02,2023-01-26,24.0,Not As Described,42,0,0.0,0,1,1,1,UPS,0.0,0,0.0,1,0,9.19,0,Legitimate,0
+TEST00260,CUSTX426913,23,559,Silver,IN,Mobile App,Android,PayPal,Toys,226.89,225.63,1.0,0,2023-12-23,2023-12-27,4.0,Accidental Order,46,12,26.1,1,0,0,1,DHL,0.0,1,0.0,6,3,1.62,1,Fraudulent Return,2
+TEST00261,CUSTX927052,70,251,New,FR,Tablet App,Windows PC,Debit Card,Books,150.04,142.5,0.0,0,2023-09-22,2023-09-29,7.0,Gift Duplicate,13,1,7.7,0,1,0,1,FedEx,0.0,0,0.0,1,1,44.1,0,Legitimate,0
+TEST00262,CUSTX222088,33,1023,Bronze,UK,Web Browser,Android,Credit Card,Shoes,60.56,53.7,0.0,0,2022-12-15,2022-12-23,8.0,Not As Described,65,41,63.1,1,0,0,1,DHL,0.0,0,0.0,8,6,7.53,0,Policy Abuser,1
+TEST00263,CUSTX419963,25,2242,Gold,IN,Web Browser,iPhone,Gift Card,Beauty,203.12,179.51,0.0,0,2022-08-22,2022-09-24,33.0,Accidental Order,37,8,21.6,1,0,1,1,DHL,0.0,0,0.0,3,3,,1,Wardrobing,3
+TEST00264,CUSTX891695,20,1727,Bronze,DE,Mobile App,Windows PC,Gift Card,Sports,335.55,290.1,1.0,0,2024-01-08,2024-02-12,35.0,Changed Mind,75,21,28.0,1,1,1,1,UPS,0.0,0,0.0,4,2,1.49,1,Wardrobing,3
+TEST00265,CUSTX340575,44,669,Bronze,IN,Tablet App,iPhone,Buy Now Pay Later,Electronics,123.28,113.91,0.0,1,2023-01-08,2023-01-29,21.0,Wrong Item Sent,73,4,5.5,0,1,0,1,FedEx,0.0,0,0.0,2,0,27.45,1,Legitimate,0
+TEST00266,CUSTX162057,32,1913,Silver,FR,Tablet App,iPad,Credit Card,Toys,198.21,214.91,1.0,0,2022-11-30,2022-12-01,1.0,Too Large,6,0,0.0,0,1,1,1,UPS,0.0,0,0.0,1,1,51.3,0,Legitimate,0
+TEST00267,CUSTX217010,33,1904,New,US,Web Browser,iPad,Gift Card,Books,224.25,193.59,1.0,0,2022-07-04,2022-08-02,29.0,Item Not Received,73,6,8.2,0,1,0,1,USPS,0.0,0,0.0,0,1,27.24,0,Legitimate,0
+TEST00268,CUSTX107992,60,1764,New,UK,Mobile App,iPad,Gift Card,Clothing,158.48,167.78,0.0,0,2023-07-02,2023-07-11,9.0,Found Better Price,57,26,45.6,0,1,0,1,DHL,0.0,0,0.0,6,2,28.21,0,Policy Abuser,1
+TEST00269,CUSTX736760,37,1763,Bronze,IN,Web Browser,Windows PC,PayPal,Beauty,110.87,120.76,0.0,0,2022-08-23,2022-09-02,10.0,Wrong Item Sent,22,2,9.1,0,1,0,1,DHL,0.0,0,0.0,1,3,18.84,0,Legitimate,0
+TEST00270,CUSTX213882,36,2047,Silver,AU,Web Browser,iPad,PayPal,Electronics,68.56,60.58,0.0,0,2023-05-06,2023-05-30,24.0,Found Better Price,22,1,4.5,1,1,1,1,UPS,0.0,0,0.0,1,0,20.96,0,Legitimate,0
+TEST00271,CUSTX406509,28,1324,Silver,FR,Tablet App,MacBook,Gift Card,Beauty,441.43,367.59,1.0,0,2023-08-12,2023-08-18,,Gift Duplicate,81,6,7.4,0,1,0,1,UPS,0.0,0,0.0,2,2,19.15,0,Legitimate,0
+TEST00272,CUSTX231238,50,1089,Platinum,IN,Web Browser,Windows PC,Gift Card,Clothing,66.03,67.16,0.0,0,2023-12-18,2023-12-19,1.0,Too Large,7,4,57.1,1,1,1,1,UPS,0.0,0,0.0,3,2,63.26,0,Policy Abuser,1
+TEST00273,CUSTX461572,65,2407,Bronze,UK,Web Browser,iPhone,Crypto,Clothing,255.64,188.79,1.0,0,2022-09-05,2022-10-04,29.0,Accidental Order,26,1,3.8,1,1,0,1,UPS,0.0,0,0.0,1,0,24.43,0,Legitimate,0
+TEST00274,CUSTX126276,59,2109,Silver,UK,Mobile App,MacBook,Debit Card,Toys,127.2,132.75,0.0,0,2022-06-17,2022-06-26,9.0,Accidental Order,45,37,82.2,1,1,1,1,FedEx,,0,0.0,3,1,70.66,0,Policy Abuser,1
+TEST00275,CUSTX105884,33,2246,New,FR,Tablet App,MacBook,Buy Now Pay Later,Books,252.78,,1.0,0,2023-12-29,2024-01-02,4.0,Too Small,58,28,48.3,1,0,0,1,UPS,0.0,0,0.0,3,2,3.49,0,Fraudulent Return,2
+TEST00276,CUSTX659212,55,1503,New,IN,Tablet App,Windows PC,Credit Card,Jewelry,98.13,98.35,0.0,0,2022-08-01,2022-08-12,11.0,Quality Issue,78,10,12.8,0,1,1,1,USPS,0.0,0,0.0,0,0,67.98,0,Legitimate,0
+TEST00277,CUSTX859088,48,1077,Bronze,US,Mobile App,iPad,Crypto,Beauty,87.6,82.42,,0,2022-10-25,2022-11-10,16.0,Gift Duplicate,13,1,7.7,1,1,1,1,USPS,0.0,0,0.0,1,1,52.5,0,Legitimate,0
+TEST00278,CUSTX691011,26,2071,,AU,Mobile App,Windows PC,Crypto,Jewelry,172.28,192.0,0.0,1,2023-01-12,2023-01-18,6.0,Found Better Price,53,5,9.4,0,1,0,1,UPS,0.0,0,0.0,0,1,54.1,0,Legitimate,0
+TEST00279,CUSTX131653,31,990,Silver,IN,Tablet App,Android,Credit Card,Sports,277.57,246.45,1.0,1,2023-09-01,2023-09-03,2.0,Accidental Order,7,0,0.0,0,0,0,1,DHL,0.0,0,0.0,0,0,69.66,0,Legitimate,0
+TEST00280,CUSTX767218,28,1674,Silver,UK,Tablet App,Windows PC,Gift Card,Books,121.35,111.69,0.0,0,2022-09-13,2022-09-24,11.0,Arrived Late,6,5,83.3,1,0,0,1,DHL,0.0,0,0.0,3,7,3.07,1,Policy Abuser,1
+TEST00281,CUSTX941590,58,481,Bronze,FR,Mobile App,Android,Debit Card,Shoes,21.55,20.64,0.0,0,2023-02-28,2023-03-17,17.0,Quality Issue,57,7,12.3,0,1,1,1,FedEx,0.0,0,0.0,0,1,,0,Legitimate,0
+TEST00282,CUSTX281181,62,1553,Silver,IN,Web Browser,iPhone,Gift Card,Clothing,353.77,404.74,1.0,1,2024-01-19,2024-01-24,5.0,Accidental Order,7,5,71.4,1,0,1,0,UPS,1.0,0,0.0,4,8,1.27,1,Fraudulent Return,2
+TEST00283,CUSTX722538,27,1156,New,AU,Web Browser,iPhone,Debit Card,Jewelry,57.68,50.74,0.0,0,2023-05-09,2023-05-22,13.0,Too Large,41,4,9.8,1,0,1,1,FedEx,0.0,0,0.0,0,0,44.69,0,Legitimate,0
+TEST00284,CUSTX736731,29,222,Platinum,UK,Tablet App,MacBook,PayPal,Electronics,186.88,225.29,1.0,0,2022-10-24,2022-10-28,4.0,Defective/Broken,44,26,59.1,0,0,1,1,FedEx,0.0,1,0.0,1,0,2.15,0,Fraudulent Return,2
+TEST00285,CUSTX388876,22,27,New,IN,Web Browser,Android,PayPal,Toys,126.93,120.57,0.0,1,2023-09-30,2023-10-19,19.0,Too Large,59,5,8.5,0,1,0,1,DHL,0.0,0,0.0,2,0,63.13,1,Legitimate,0
+TEST00286,CUSTX576375,57,489,Gold,UK,Mobile App,iPad,Debit Card,Home & Kitchen,640.16,485.38,1.0,0,2022-09-17,2022-09-21,4.0,Changed Mind,44,22,50.0,0,1,0,0,DHL,0.0,1,1.0,1,1,3.31,1,Fraudulent Return,2
+TEST00287,CUSTX719965,30,1817,,DE,Web Browser,Windows PC,Buy Now Pay Later,Sports,505.15,449.99,1.0,0,2024-01-03,2024-01-04,1.0,Quality Issue,65,30,46.2,1,0,1,0,USPS,0.0,0,0.0,2,6,0.66,0,Fraudulent Return,2
+TEST00288,CUSTX931423,60,2177,Bronze,CA,Tablet App,iPhone,Buy Now Pay Later,Electronics,108.18,95.17,,0,2023-01-13,2023-01-17,4.0,Quality Issue,72,1,1.4,0,1,0,1,UPS,0.0,0,0.0,0,0,4.41,0,Legitimate,0
+TEST00289,CUSTX161588,26,787,New,CA,Mobile App,Windows PC,Debit Card,Shoes,802.51,729.55,1.0,0,2023-02-10,2023-03-17,35.0,Gift Duplicate,24,8,33.3,1,0,0,1,FedEx,0.0,0,0.0,1,2,,1,Wardrobing,3
+TEST00290,CUSTX439078,60,2484,Bronze,US,Web Browser,Android,Crypto,Clothing,897.75,967.81,,1,2022-09-19,2022-09-23,4.0,Too Small,24,16,66.7,0,1,1,0,DHL,0.0,0,0.0,6,0,3.1,0,Fraudulent Return,2
+TEST00291,CUSTX964569,52,991,New,IN,Tablet App,MacBook,Crypto,Toys,48.87,30.09,0.0,0,2022-10-29,2022-11-21,23.0,Item Not Received,83,9,10.8,0,1,1,1,USPS,0.0,0,0.0,1,0,21.4,0,Legitimate,0
+TEST00292,CUSTX358069,68,146,Bronze,DE,Web Browser,iPhone,Crypto,Beauty,139.95,137.28,0.0,0,2022-09-04,2022-09-30,26.0,Wrong Item Sent,7,1,14.3,1,1,1,1,UPS,0.0,0,0.0,1,2,0.49,0,Wardrobing,3
+TEST00293,CUSTX719324,45,678,New,AU,Tablet App,Android,Buy Now Pay Later,Sports,137.12,127.27,0.0,1,2023-03-01,2023-03-30,29.0,Item Not Received,73,4,5.5,1,1,0,1,FedEx,0.0,0,0.0,0,0,26.63,0,Legitimate,0
+TEST00294,CUSTX566668,26,1251,New,IN,Mobile App,MacBook,Credit Card,Home & Kitchen,189.0,173.33,0.0,1,2022-12-27,2023-01-14,18.0,Gift Duplicate,17,0,0.0,1,1,1,1,FedEx,1.0,0,0.0,0,0,58.45,0,Legitimate,0
+TEST00295,CUSTX792786,20,54,Bronze,UK,Tablet App,iPhone,Credit Card,Home & Kitchen,200.77,151.66,0.0,0,2023-09-08,2023-10-07,29.0,Defective/Broken,50,3,6.0,0,1,0,1,FedEx,0.0,0,0.0,0,0,41.89,0,Legitimate,0
+TEST00296,CUSTX471584,36,270,Gold,FR,Web Browser,Android,Crypto,Books,227.09,210.24,1.0,1,2022-11-23,2022-12-21,28.0,Changed Mind,77,3,3.9,0,1,1,1,UPS,0.0,0,0.0,0,0,24.68,1,Legitimate,0
+TEST00297,CUSTX686557,30,48,Bronze,IN,Tablet App,Windows PC,Crypto,Sports,169.01,,0.0,0,2023-10-05,2023-10-17,12.0,Gift Duplicate,65,8,12.3,0,1,0,0,UPS,0.0,0,0.0,0,1,2.3,0,Legitimate,0
+TEST00298,CUSTX856409,21,264,New,DE,Web Browser,Android,Credit Card,Home & Kitchen,97.8,94.43,0.0,0,2022-12-27,2023-01-10,14.0,Gift Duplicate,84,4,4.8,0,0,0,1,DHL,0.0,0,,0,0,36.33,0,Legitimate,0
+TEST00299,CUSTX593385,34,1135,Silver,AU,Web Browser,Windows PC,Credit Card,Home & Kitchen,299.8,287.56,1.0,1,2022-09-17,2022-09-20,3.0,Changed Mind,27,7,25.9,0,0,1,0,DHL,1.0,1,0.0,1,4,3.86,0,Fraudulent Return,2
+TEST00300,CUSTX661391,37,1647,Bronze,IN,Mobile App,Android,Crypto,Beauty,178.37,144.04,,0,2022-12-21,2022-12-27,6.0,Defective/Broken,55,4,7.3,1,1,0,1,DHL,0.0,0,0.0,0,3,8.86,0,Legitimate,0
+TEST00301,CUSTX720823,57,625,New,FR,Web Browser,Android,Crypto,Electronics,115.97,,0.0,1,2022-09-10,2022-09-19,9.0,Item Not Received,47,4,8.5,1,0,0,1,DHL,0.0,0,0.0,1,0,60.97,0,Legitimate,0
+TEST00302,CUSTX356097,58,818,Platinum,FR,Tablet App,MacBook,PayPal,Beauty,196.85,176.34,0.0,0,2022-07-28,2022-08-26,29.0,Accidental Order,83,68,81.9,0,1,0,0,FedEx,0.0,0,1.0,1,1,24.04,1,Policy Abuser,1
+TEST00303,CUSTX494043,54,1728,New,DE,Tablet App,Windows PC,PayPal,Shoes,405.68,351.19,1.0,1,2023-08-16,2023-09-15,,Accidental Order,30,7,23.3,1,0,0,1,FedEx,0.0,0,0.0,0,2,2.64,0,Wardrobing,3
+TEST00304,CUSTX843755,64,2232,New,DE,Mobile App,iPad,Debit Card,Sports,244.9,242.68,,1,2023-03-06,2023-03-19,,Not As Described,35,3,8.6,0,1,0,1,UPS,0.0,0,0.0,0,0,0.95,0,Legitimate,0
+TEST00305,CUSTX485727,54,2491,Silver,IN,Tablet App,Android,Buy Now Pay Later,Beauty,327.34,231.73,1.0,0,2022-07-30,2022-08-16,17.0,Accidental Order,36,2,5.6,0,1,0,1,USPS,0.0,0,0.0,0,0,44.08,0,Legitimate,0
+TEST00306,CUSTX764206,50,186,New,US,Mobile App,iPhone,Crypto,Toys,143.54,111.69,0.0,0,2023-10-19,2023-10-27,8.0,Item Not Received,63,6,9.5,0,0,0,1,FedEx,0.0,0,0.0,0,0,27.82,0,Legitimate,0
+TEST00307,CUSTX189140,65,620,Bronze,DE,Tablet App,iPad,Crypto,Home & Kitchen,196.01,195.9,1.0,1,2022-12-01,2022-12-03,2.0,Found Better Price,19,15,78.9,1,1,0,1,UPS,0.0,0,0.0,3,2,4.75,0,Policy Abuser,1
+TEST00308,CUSTX374694,21,1886,Gold,UK,Mobile App,iPad,Credit Card,Books,51.82,52.44,0.0,0,2022-09-19,2022-09-28,9.0,Found Better Price,19,3,15.8,0,0,1,1,FedEx,0.0,0,0.0,0,0,58.39,1,Legitimate,0
+TEST00309,CUSTX910166,60,1912,Bronze,FR,Tablet App,iPhone,PayPal,Clothing,178.1,143.16,0.0,1,2023-02-06,2023-02-24,18.0,Not As Described,19,10,52.6,1,1,0,1,UPS,0.0,0,1.0,7,5,24.03,0,Policy Abuser,1
+TEST00310,CUSTX586649,63,484,Silver,FR,Web Browser,Android,Debit Card,Sports,75.1,91.55,0.0,0,2023-04-16,2023-05-12,26.0,Defective/Broken,44,4,9.1,0,1,1,1,FedEx,0.0,0,0.0,0,0,6.15,0,Legitimate,0
+TEST00311,CUSTX870981,67,1497,Bronze,IN,Tablet App,Android,Crypto,Clothing,218.58,164.64,1.0,0,2023-07-15,2023-08-12,28.0,Too Large,47,4,8.5,0,0,0,1,DHL,0.0,0,0.0,1,1,6.92,1,Legitimate,0
+TEST00312,CUSTX481426,48,661,Silver,FR,Mobile App,iPhone,Credit Card,Toys,148.27,102.31,0.0,0,2022-07-01,2022-07-17,16.0,Found Better Price,11,0,0.0,1,1,1,1,DHL,0.0,0,0.0,2,0,67.45,0,Legitimate,0
+TEST00313,CUSTX195629,37,1402,Bronze,AU,Mobile App,Windows PC,Buy Now Pay Later,Books,257.27,229.05,1.0,0,2022-09-27,2022-10-18,21.0,Too Small,28,1,3.6,0,1,0,1,DHL,0.0,0,0.0,0,0,46.89,0,Legitimate,0
+TEST00314,CUSTX681144,60,654,Silver,US,Web Browser,MacBook,Credit Card,Home & Kitchen,146.75,112.54,,0,2023-10-20,2023-11-15,26.0,Gift Duplicate,20,3,15.0,0,0,0,1,FedEx,0.0,0,0.0,1,0,1.24,0,Legitimate,0
+TEST00315,CUSTX538776,66,1165,,CA,Mobile App,Android,Debit Card,Home & Kitchen,215.39,219.52,0.0,0,2023-01-31,2023-02-11,11.0,Arrived Late,12,1,8.3,0,0,0,1,FedEx,0.0,0,,0,1,56.28,1,Legitimate,0
+TEST00316,CUSTX318825,61,2108,Bronze,US,Mobile App,Windows PC,Crypto,Electronics,217.72,239.82,1.0,0,2023-07-12,2023-07-26,14.0,Not As Described,82,11,13.4,0,1,0,1,UPS,0.0,0,0.0,1,0,18.01,0,Legitimate,0
+TEST00317,CUSTX599616,53,1033,Bronze,AU,Web Browser,MacBook,Gift Card,Toys,101.09,107.79,0.0,0,2023-10-04,2023-10-26,22.0,Changed Mind,58,5,8.6,0,1,0,1,UPS,0.0,0,0.0,0,1,58.16,0,Legitimate,0
+TEST00318,CUSTX206772,44,934,Gold,AU,Tablet App,iPad,Gift Card,Shoes,44.68,48.14,0.0,1,2023-07-06,2023-07-25,19.0,Not As Described,64,7,10.9,1,1,1,1,USPS,0.0,0,0.0,0,0,40.83,0,Legitimate,0
+TEST00319,CUSTX496917,21,1681,Gold,UK,Tablet App,iPhone,Buy Now Pay Later,Toys,65.42,49.06,0.0,0,2023-06-17,2023-07-09,22.0,Wrong Item Sent,8,0,0.0,0,0,0,1,USPS,0.0,0,0.0,1,1,19.4,0,Legitimate,0
+TEST00320,CUSTX261840,52,257,Bronze,IN,Tablet App,iPad,Debit Card,Toys,365.31,321.27,1.0,0,2022-08-09,2022-08-13,4.0,Not As Described,68,14,20.6,1,0,1,0,DHL,0.0,0,0.0,8,1,4.46,1,Fraudulent Return,2
+TEST00321,CUSTX622706,69,1904,Silver,FR,Mobile App,Android,Debit Card,Beauty,205.01,223.79,1.0,0,2023-05-03,2023-05-15,12.0,Accidental Order,5,0,0.0,1,1,1,1,DHL,1.0,0,0.0,0,0,69.92,0,Legitimate,0
+TEST00322,CUSTX517118,39,904,Bronze,US,Tablet App,Android,PayPal,Home & Kitchen,92.57,82.82,0.0,0,2023-03-14,2023-04-06,23.0,Arrived Late,47,0,0.0,0,1,0,1,UPS,0.0,0,0.0,0,0,16.51,0,Legitimate,0
+TEST00323,CUSTX203156,33,1421,,CA,Mobile App,iPad,Credit Card,Clothing,509.67,568.17,1.0,0,2023-06-17,2023-08-10,54.0,Accidental Order,8,4,50.0,1,1,1,1,USPS,0.0,0,0.0,3,4,1.23,0,Wardrobing,3
+TEST00324,CUSTX191618,60,624,Bronze,CA,Web Browser,iPhone,Crypto,Books,70.69,61.84,0.0,0,2022-07-04,2022-07-31,27.0,Too Small,50,1,2.0,1,0,1,1,FedEx,0.0,0,0.0,0,1,31.8,0,Legitimate,0
+TEST00325,CUSTX514409,20,347,Silver,DE,Mobile App,MacBook,Credit Card,Beauty,197.04,175.58,1.0,0,2023-08-31,2023-09-18,18.0,Defective/Broken,8,1,12.5,1,1,0,1,UPS,0.0,0,0.0,1,1,35.54,0,Legitimate,0
+TEST00326,CUSTX370008,35,521,Silver,IN,Web Browser,MacBook,Credit Card,Clothing,61.33,65.65,0.0,0,2023-10-14,2023-10-21,7.0,Accidental Order,60,35,58.3,1,1,0,1,USPS,,0,1.0,3,7,,1,Policy Abuser,1
+TEST00327,CUSTX718116,39,919,New,FR,Web Browser,Windows PC,Gift Card,Clothing,212.42,217.4,1.0,0,2022-12-05,2022-12-12,,Item Not Received,48,5,10.4,0,1,0,1,USPS,0.0,0,0.0,1,0,53.35,0,Legitimate,0
+TEST00328,CUSTX450126,65,310,,IN,Mobile App,iPad,PayPal,Home & Kitchen,621.78,703.33,1.0,0,2023-11-07,2023-11-12,5.0,Wrong Item Sent,34,17,50.0,1,1,0,0,USPS,0.0,0,0.0,3,7,1.28,0,Fraudulent Return,2
+TEST00329,CUSTX487461,32,1768,Bronze,FR,Mobile App,iPhone,Buy Now Pay Later,Beauty,226.29,271.85,1.0,0,2023-05-31,2023-06-05,5.0,Quality Issue,39,25,64.1,1,1,0,1,FedEx,0.0,1,0.0,3,7,4.28,0,Fraudulent Return,2
+TEST00330,CUSTX359664,55,2438,Bronze,IN,Mobile App,iPad,PayPal,Clothing,73.67,57.7,0.0,0,2023-09-13,2023-09-17,4.0,Quality Issue,32,4,12.5,0,0,0,1,FedEx,0.0,0,0.0,0,1,70.02,0,Legitimate,0
+TEST00331,CUSTX919496,50,1397,Gold,AU,Mobile App,iPhone,Credit Card,Jewelry,64.46,63.0,0.0,1,2022-11-19,2022-12-01,12.0,Too Small,10,1,10.0,0,0,0,1,USPS,0.0,0,0.0,0,0,,1,Legitimate,0
+TEST00332,CUSTX394444,50,2392,Bronze,UK,Web Browser,iPad,Crypto,Shoes,113.31,94.15,0.0,0,2023-02-05,2023-02-28,23.0,Not As Described,38,2,5.3,0,1,0,1,DHL,0.0,0,0.0,1,0,45.16,0,Legitimate,0
+TEST00333,CUSTX916706,63,540,Silver,CA,Web Browser,iPhone,Gift Card,Beauty,223.68,222.6,1.0,0,2023-06-03,2023-06-12,9.0,Too Large,77,5,6.5,0,1,0,1,UPS,0.0,0,0.0,1,0,10.94,0,Legitimate,0
+TEST00334,CUSTX802930,30,2325,,FR,Tablet App,MacBook,PayPal,Shoes,229.62,,1.0,0,2022-12-29,2023-01-13,15.0,Changed Mind,68,2,2.9,0,1,1,1,FedEx,0.0,0,0.0,1,0,54.32,1,Legitimate,0
+TEST00335,CUSTX857142,49,2075,Gold,US,Web Browser,Android,PayPal,Clothing,94.04,100.18,0.0,0,2023-10-10,2023-10-17,7.0,Accidental Order,49,1,2.0,0,1,0,1,USPS,0.0,0,0.0,0,0,66.01,1,Legitimate,0
+TEST00336,CUSTX682949,26,1527,New,CA,Web Browser,iPhone,Credit Card,Clothing,205.09,181.23,0.0,0,2022-11-30,2022-12-13,13.0,Not As Described,33,2,6.1,0,1,1,1,UPS,0.0,0,,0,1,,1,Legitimate,0
+TEST00337,CUSTX403338,31,261,,DE,Web Browser,Android,PayPal,Clothing,331.99,303.59,1.0,0,2022-07-28,2022-08-09,,Item Not Received,16,11,68.8,1,0,0,1,USPS,0.0,0,1.0,2,4,42.28,0,Policy Abuser,1
+TEST00338,CUSTX604572,55,2197,Bronze,US,Web Browser,Android,Credit Card,Clothing,211.52,189.75,1.0,0,2023-08-05,2023-08-19,14.0,Arrived Late,9,0,0.0,1,1,1,1,DHL,,0,0.0,0,0,27.1,0,Legitimate,0
+TEST00339,CUSTX364775,62,691,,DE,Mobile App,iPhone,Buy Now Pay Later,Sports,297.75,262.05,1.0,0,2022-10-16,2022-10-31,15.0,Too Large,15,1,6.7,0,1,0,1,FedEx,0.0,0,0.0,0,0,5.4,1,Legitimate,0
+TEST00340,CUSTX322954,52,879,,UK,Mobile App,iPhone,Buy Now Pay Later,Clothing,170.8,145.79,0.0,0,2023-10-02,2023-11-01,30.0,Changed Mind,13,0,0.0,1,0,0,1,DHL,0.0,0,0.0,0,0,38.79,0,Legitimate,0
+TEST00341,CUSTX380650,69,229,Bronze,US,Tablet App,Windows PC,PayPal,Electronics,194.64,172.37,0.0,1,2023-02-11,2023-02-20,,Changed Mind,51,5,9.8,0,0,1,1,USPS,0.0,0,0.0,1,0,42.48,0,Legitimate,0
+TEST00342,CUSTX358727,35,1622,New,FR,Mobile App,MacBook,Crypto,Beauty,286.62,243.6,1.0,0,2022-07-05,2022-07-30,25.0,Wrong Item Sent,10,0,0.0,0,1,1,1,UPS,0.0,0,0.0,1,1,72.6,0,Legitimate,0
+TEST00343,CUSTX278798,22,139,Bronze,AU,Web Browser,iPad,Debit Card,Toys,120.32,100.88,0.0,0,2022-09-02,2022-09-11,9.0,Item Not Received,8,1,12.5,0,0,0,1,DHL,0.0,0,0.0,1,0,12.35,1,Legitimate,0
+TEST00344,CUSTX346436,49,670,New,DE,Web Browser,iPhone,Credit Card,Toys,275.43,221.77,1.0,0,2022-07-05,2022-07-25,20.0,Too Large,32,1,3.1,0,0,0,1,DHL,0.0,0,0.0,0,0,5.51,0,Legitimate,0
+TEST00345,CUSTX716591,36,2020,New,US,Web Browser,Windows PC,PayPal,Shoes,119.6,105.54,0.0,0,2023-01-26,2023-02-14,19.0,Defective/Broken,30,2,6.7,0,0,0,1,FedEx,0.0,0,,2,1,0.68,1,Legitimate,0
+TEST00346,CUSTX651653,60,2215,Bronze,DE,Mobile App,iPhone,Credit Card,Sports,55.93,49.83,0.0,0,2023-09-21,2023-09-25,4.0,Accidental Order,48,3,6.2,0,1,1,1,FedEx,0.0,0,0.0,0,0,9.35,0,Legitimate,0
+TEST00347,CUSTX816681,56,133,New,US,Mobile App,iPhone,PayPal,Toys,113.42,109.38,0.0,0,2022-07-06,2022-07-07,1.0,Changed Mind,21,2,9.5,1,1,0,1,DHL,0.0,0,0.0,0,1,,1,Legitimate,0
+TEST00348,CUSTX488771,56,1140,Gold,CA,Mobile App,Android,Crypto,Sports,646.72,,,0,2023-07-21,2023-07-25,4.0,Item Not Received,73,10,13.7,0,0,1,0,FedEx,1.0,0,0.0,3,4,,0,Fraudulent Return,2
+TEST00349,CUSTX982777,24,2261,Platinum,CA,Mobile App,Windows PC,Gift Card,Books,419.85,397.53,,0,2023-10-23,2023-11-16,24.0,Changed Mind,18,1,5.6,1,1,1,1,UPS,0.0,0,0.0,0,0,24.18,0,Legitimate,0
+TEST00350,CUSTX710056,19,1286,New,AU,Web Browser,Windows PC,PayPal,Electronics,252.23,,1.0,0,2023-05-25,2023-06-01,7.0,Too Small,29,1,3.4,0,0,0,1,DHL,0.0,0,0.0,0,0,34.02,0,Legitimate,0
+TEST00351,CUSTX121798,40,128,Bronze,DE,Web Browser,Android,Gift Card,Toys,681.45,582.03,1.0,0,2023-09-07,2023-09-11,4.0,Arrived Late,76,8,10.5,1,0,1,0,UPS,0.0,1,1.0,4,6,3.32,0,Fraudulent Return,2
+TEST00352,CUSTX831634,70,975,Silver,AU,Web Browser,iPad,Crypto,Clothing,89.96,83.59,,0,2022-11-29,2022-12-14,15.0,Changed Mind,29,4,13.8,1,1,0,1,DHL,0.0,0,0.0,2,1,,0,Legitimate,0
+TEST00353,CUSTX355301,69,1414,Gold,US,Tablet App,iPad,Credit Card,Sports,77.13,68.41,0.0,0,2023-01-13,2023-01-26,13.0,Accidental Order,71,7,9.9,0,1,1,1,FedEx,0.0,0,0.0,0,0,,1,Legitimate,0
+TEST00354,CUSTX162349,65,371,,FR,Web Browser,iPhone,Crypto,Toys,166.13,151.7,0.0,1,2023-03-08,2023-03-12,4.0,Arrived Late,33,10,30.3,1,1,1,0,UPS,1.0,1,,3,4,3.72,0,Fraudulent Return,2
+TEST00355,CUSTX714631,26,1205,Gold,DE,Tablet App,iPhone,Gift Card,Electronics,393.18,312.3,1.0,0,2022-12-22,2023-02-06,46.0,Item Not Received,14,5,35.7,1,1,1,1,USPS,0.0,0,0.0,5,5,1.77,0,Wardrobing,3
+TEST00356,CUSTX572632,65,2308,,AU,Web Browser,Android,Buy Now Pay Later,Sports,295.93,243.47,1.0,0,2023-11-13,2023-12-09,26.0,Arrived Late,22,2,9.1,0,1,0,1,DHL,0.0,0,0.0,0,0,22.86,0,Legitimate,0
+TEST00357,CUSTX848324,36,1857,New,AU,Tablet App,MacBook,Buy Now Pay Later,Books,198.22,203.69,1.0,0,2023-05-14,2023-05-26,12.0,Defective/Broken,63,9,14.3,1,1,1,1,UPS,1.0,0,0.0,1,1,65.76,1,Legitimate,0
+TEST00358,CUSTX956680,45,254,Bronze,DE,Mobile App,MacBook,Debit Card,Jewelry,439.48,482.78,1.0,0,2023-10-03,2023-10-06,3.0,Not As Described,7,1,14.3,0,1,1,0,DHL,0.0,0,1.0,10,5,3.3,1,Fraudulent Return,2
+TEST00359,CUSTX470418,31,752,Silver,CA,Mobile App,Windows PC,Gift Card,Electronics,152.39,142.62,0.0,0,2022-10-22,2022-11-03,12.0,Too Large,35,2,5.7,0,1,1,1,FedEx,0.0,0,0.0,1,0,44.45,1,Legitimate,0
+TEST00360,CUSTX389205,22,260,New,CA,Web Browser,iPad,PayPal,Jewelry,118.97,124.06,0.0,0,2022-06-30,2022-07-26,26.0,Item Not Received,46,2,4.3,1,1,1,1,DHL,0.0,0,0.0,2,0,27.07,1,Legitimate,0
+TEST00361,CUSTX472367,31,1314,Platinum,CA,Web Browser,Android,Credit Card,Home & Kitchen,370.55,262.97,1.0,1,2022-09-13,2022-11-03,51.0,Too Large,44,26,59.1,1,1,0,1,FedEx,0.0,0,0.0,2,0,3.5,0,Wardrobing,3
+TEST00362,CUSTX881020,43,1264,Silver,IN,Tablet App,iPad,Crypto,Clothing,160.67,146.56,0.0,0,2023-10-03,2023-10-20,17.0,Quality Issue,20,15,75.0,1,1,0,1,USPS,0.0,0,0.0,2,5,12.53,0,Policy Abuser,1
+TEST00363,CUSTX560646,37,2085,,US,Tablet App,iPad,Crypto,Home & Kitchen,55.02,48.08,0.0,1,2022-09-03,2022-09-07,4.0,Too Large,63,9,14.3,0,0,0,1,UPS,0.0,0,0.0,0,0,34.58,1,Legitimate,0
+TEST00364,CUSTX481486,65,1042,Silver,CA,Mobile App,iPad,Crypto,Toys,107.73,81.5,0.0,1,2024-01-05,2024-01-16,11.0,Wrong Item Sent,36,28,77.8,1,0,0,1,FedEx,0.0,0,1.0,2,3,69.03,0,Policy Abuser,1
+TEST00365,CUSTX754330,43,1043,Gold,AU,Tablet App,Android,PayPal,Books,242.63,263.02,1.0,0,2023-04-08,2023-05-05,27.0,Too Small,19,0,0.0,1,1,1,1,DHL,0.0,0,0.0,2,1,54.4,1,Legitimate,0
+TEST00366,CUSTX348864,35,1532,Bronze,AU,Tablet App,Windows PC,Debit Card,Electronics,55.16,51.11,0.0,0,2023-06-12,2023-07-06,24.0,Gift Duplicate,63,1,1.6,0,0,1,1,FedEx,0.0,0,0.0,1,0,1.29,1,Legitimate,0
+TEST00367,CUSTX670076,58,1402,Silver,AU,Mobile App,Android,PayPal,Electronics,41.16,48.25,0.0,0,2023-04-19,2023-04-28,9.0,Found Better Price,50,2,4.0,0,1,1,1,DHL,0.0,0,0.0,0,0,28.24,0,Legitimate,0
+TEST00368,CUSTX888218,52,1524,,IN,Tablet App,Android,Debit Card,Clothing,105.21,94.69,0.0,0,2023-01-04,2023-01-15,11.0,Accidental Order,63,28,44.4,1,1,0,1,USPS,0.0,0,0.0,6,1,7.2,1,Policy Abuser,1
+TEST00369,CUSTX883223,23,457,Bronze,FR,Web Browser,Windows PC,Credit Card,Sports,174.1,153.91,0.0,1,2023-08-07,2023-08-08,1.0,Changed Mind,36,21,58.3,1,1,0,1,FedEx,0.0,0,0.0,0,4,55.14,0,Policy Abuser,1
+TEST00370,CUSTX282074,41,363,New,IN,Mobile App,iPad,Buy Now Pay Later,Electronics,64.58,54.2,0.0,0,2023-02-02,2023-03-03,29.0,Changed Mind,55,5,9.1,0,0,0,1,FedEx,0.0,0,,0,1,45.24,0,Legitimate,0
+TEST00371,CUSTX763459,47,1636,Silver,CA,Mobile App,Android,Credit Card,Clothing,38.09,,0.0,0,2022-10-13,2022-10-25,12.0,Wrong Item Sent,45,3,6.7,1,1,0,1,USPS,0.0,0,0.0,1,0,,1,Legitimate,0
+TEST00372,CUSTX994787,29,130,Bronze,US,Web Browser,Android,Crypto,Home & Kitchen,306.59,282.96,1.0,0,2022-11-29,2022-12-13,14.0,Too Small,22,1,4.5,1,1,1,1,USPS,0.0,0,0.0,0,0,72.95,0,Legitimate,0
+TEST00373,CUSTX564819,57,1481,Silver,DE,Web Browser,Android,Debit Card,Clothing,117.39,126.95,0.0,0,2023-08-25,2023-09-07,,Defective/Broken,64,34,53.1,1,1,1,1,DHL,0.0,0,0.0,4,8,18.51,1,Policy Abuser,1
+TEST00374,CUSTX201842,24,2436,Gold,US,Mobile App,iPad,Credit Card,Clothing,348.32,460.35,1.0,0,2022-07-31,2022-08-01,1.0,Found Better Price,77,14,18.2,0,0,1,1,FedEx,0.0,1,0.0,5,4,3.98,1,Fraudulent Return,2
+TEST00375,CUSTX249362,56,1345,Bronze,CA,Tablet App,Windows PC,Crypto,Books,219.88,186.51,,0,2022-10-06,2022-10-10,,Arrived Late,66,32,48.5,1,0,0,1,USPS,,0,,3,1,36.83,0,Policy Abuser,1
+TEST00376,CUSTX897304,24,1443,,IN,Tablet App,iPad,Crypto,Sports,125.61,104.26,0.0,0,2023-01-30,2023-02-19,20.0,Gift Duplicate,23,1,4.3,1,1,0,1,UPS,0.0,0,0.0,0,0,,0,Legitimate,0
+TEST00377,CUSTX146978,42,1693,Platinum,DE,Web Browser,MacBook,Credit Card,Sports,91.76,65.09,0.0,0,2023-01-12,2023-01-13,1.0,Quality Issue,22,2,9.1,0,1,1,1,FedEx,0.0,0,0.0,0,0,31.75,0,Legitimate,0
+TEST00378,CUSTX771526,27,2351,Bronze,FR,Web Browser,Windows PC,PayPal,Beauty,113.47,98.8,0.0,0,2023-11-16,2023-12-14,28.0,Gift Duplicate,29,13,44.8,1,0,0,1,FedEx,0.0,0,0.0,3,4,2.83,0,Policy Abuser,1
+TEST00379,CUSTX870894,38,783,Gold,AU,Web Browser,iPad,Gift Card,Shoes,163.8,157.92,0.0,0,2023-06-24,2023-07-22,28.0,Changed Mind,50,5,10.0,0,0,1,1,DHL,0.0,0,0.0,0,1,20.98,0,Legitimate,0
+TEST00380,CUSTX763194,55,837,Gold,AU,Tablet App,iPad,PayPal,Clothing,379.84,384.45,1.0,0,2022-08-24,2022-10-01,38.0,Item Not Received,81,22,27.2,1,1,0,1,UPS,0.0,0,0.0,3,2,4.04,1,Wardrobing,3
+TEST00381,CUSTX203310,55,298,Silver,CA,Web Browser,Windows PC,Crypto,Beauty,177.92,169.48,0.0,0,2023-05-01,2023-05-16,15.0,Item Not Received,57,25,43.9,1,0,1,1,USPS,0.0,0,0.0,3,0,10.88,0,Policy Abuser,1
+TEST00382,CUSTX826129,30,1730,Gold,UK,Tablet App,iPad,Crypto,Jewelry,129.31,94.13,0.0,0,2022-07-12,2022-08-17,36.0,Not As Described,29,11,37.9,1,1,0,1,DHL,0.0,0,0.0,4,3,1.48,1,Wardrobing,3
+TEST00383,CUSTX622687,23,982,Gold,CA,Web Browser,Android,Buy Now Pay Later,Jewelry,88.96,72.09,0.0,0,2023-12-13,2024-01-07,25.0,Gift Duplicate,30,4,13.3,1,1,1,1,UPS,0.0,0,,1,0,73.79,1,Legitimate,0
+TEST00384,CUSTX608079,60,1070,Silver,UK,Mobile App,iPhone,Credit Card,Clothing,89.8,68.66,0.0,0,2023-04-29,2023-05-06,7.0,Wrong Item Sent,23,1,4.3,1,1,1,1,DHL,1.0,0,0.0,0,0,50.0,1,Legitimate,0
+TEST00385,CUSTX778012,25,483,New,FR,Tablet App,Windows PC,Debit Card,Sports,65.06,60.88,0.0,1,2023-06-28,2023-07-14,,Arrived Late,24,3,12.5,0,1,0,1,DHL,0.0,0,,3,1,1.48,1,Legitimate,0
+TEST00386,CUSTX691228,70,2097,,UK,Web Browser,MacBook,Gift Card,Clothing,54.13,51.15,0.0,0,2023-04-11,2023-04-15,4.0,Item Not Received,47,1,2.1,1,1,1,1,DHL,0.0,0,0.0,1,0,20.35,1,Legitimate,0
+TEST00387,CUSTX338511,51,609,New,US,Tablet App,Android,Debit Card,Electronics,106.35,99.33,0.0,0,2023-12-12,2023-12-26,14.0,Quality Issue,83,9,10.8,1,1,0,1,UPS,0.0,0,0.0,1,0,32.66,0,Legitimate,0
+TEST00388,CUSTX864145,20,806,New,UK,Tablet App,iPhone,PayPal,Toys,188.52,144.13,0.0,0,2022-07-08,2022-07-16,8.0,Not As Described,13,1,7.7,1,1,0,1,FedEx,0.0,0,0.0,0,1,15.39,0,Legitimate,0
+TEST00389,CUSTX101335,44,1491,Bronze,AU,Mobile App,Android,Buy Now Pay Later,Home & Kitchen,162.72,160.45,0.0,1,2023-12-13,2023-12-22,9.0,Quality Issue,21,1,4.8,1,0,1,1,DHL,0.0,0,0.0,0,0,60.61,1,Legitimate,0
+TEST00390,CUSTX527655,41,668,Bronze,CA,Web Browser,iPhone,Buy Now Pay Later,Beauty,102.98,92.75,0.0,1,2023-05-10,2023-05-12,2.0,Quality Issue,59,4,6.8,0,0,1,1,UPS,0.0,0,0.0,0,1,32.71,0,Legitimate,0
+TEST00391,CUSTX884046,53,2049,New,FR,Web Browser,iPad,Crypto,Clothing,305.69,283.07,1.0,0,2022-07-12,2022-07-23,11.0,Not As Described,75,4,5.3,0,1,0,1,USPS,0.0,0,0.0,0,0,59.26,0,Legitimate,0
+TEST00392,CUSTX626646,29,1064,Gold,IN,Mobile App,iPad,PayPal,Books,311.82,270.06,1.0,0,2023-03-27,2023-03-30,3.0,Wrong Item Sent,62,18,29.0,1,1,0,0,FedEx,1.0,1,0.0,2,1,1.99,0,Fraudulent Return,2
+TEST00393,CUSTX854618,23,1614,Platinum,UK,Mobile App,iPhone,Debit Card,Toys,370.46,345.2,1.0,0,2023-06-08,2023-06-21,,Changed Mind,72,1,1.4,0,1,0,1,FedEx,0.0,0,0.0,0,0,6.87,0,Legitimate,0
+TEST00394,CUSTX844640,25,147,Silver,US,Mobile App,iPad,Credit Card,Electronics,127.39,110.95,0.0,0,2023-08-18,2023-08-21,3.0,Not As Described,52,7,13.5,0,1,0,1,UPS,0.0,0,0.0,0,1,29.45,1,Legitimate,0
+TEST00395,CUSTX578466,59,538,New,DE,Tablet App,Windows PC,Buy Now Pay Later,Toys,640.7,672.32,1.0,0,2022-09-13,2022-09-30,17.0,Too Small,58,7,12.1,0,0,1,1,DHL,0.0,0,,0,0,39.87,0,Legitimate,0
+TEST00396,CUSTX674357,24,1407,New,FR,Mobile App,iPhone,Gift Card,Beauty,98.78,92.8,0.0,0,2023-10-29,2023-11-02,4.0,Not As Described,36,5,13.9,0,1,1,1,UPS,0.0,0,0.0,0,1,,1,Legitimate,0
+TEST00397,CUSTX531081,65,1758,New,US,Tablet App,MacBook,PayPal,Shoes,146.45,154.25,,0,2023-02-20,2023-02-26,6.0,Accidental Order,41,4,9.8,0,1,1,1,DHL,,0,0.0,0,0,40.42,0,Legitimate,0
+TEST00398,CUSTX185216,50,191,Silver,AU,Web Browser,MacBook,Buy Now Pay Later,Shoes,362.47,,1.0,0,2023-08-30,2023-09-06,7.0,Arrived Late,18,0,0.0,0,0,0,1,FedEx,0.0,0,0.0,0,0,,0,Legitimate,0
+TEST00399,CUSTX648387,48,902,Silver,IN,Mobile App,iPhone,Buy Now Pay Later,Books,109.67,103.87,0.0,1,2023-12-14,2024-01-11,28.0,Item Not Received,76,41,53.9,1,0,0,1,UPS,0.0,0,0.0,4,2,27.91,0,Policy Abuser,1
+TEST00400,CUSTX465957,18,619,Silver,US,Web Browser,MacBook,PayPal,Toys,128.79,109.03,,1,2023-03-28,2023-04-03,6.0,Item Not Received,23,3,13.0,0,1,1,1,USPS,0.0,0,0.0,0,0,24.9,0,Legitimate,0
+TEST00401,CUSTX504986,70,740,Platinum,CA,Mobile App,Android,Debit Card,Home & Kitchen,175.36,142.24,0.0,0,2022-06-03,2022-06-10,7.0,Found Better Price,6,1,16.7,0,1,0,1,FedEx,1.0,0,0.0,0,0,48.24,0,Legitimate,0
+TEST00402,CUSTX111963,49,1946,Bronze,US,Web Browser,Android,Debit Card,Beauty,737.5,764.0,,0,2023-03-13,2023-03-15,2.0,Arrived Late,19,8,42.1,1,1,0,0,UPS,0.0,0,0.0,1,3,1.85,0,Fraudulent Return,2
+TEST00403,CUSTX923413,62,1574,Silver,AU,Web Browser,Android,Buy Now Pay Later,Toys,155.19,110.02,0.0,0,2022-09-03,2022-10-01,28.0,Item Not Received,66,1,1.5,0,1,0,1,FedEx,0.0,0,0.0,0,0,73.81,0,Legitimate,0
+TEST00404,CUSTX942226,52,2269,New,UK,Tablet App,Windows PC,Gift Card,Sports,72.68,64.42,0.0,0,2023-01-08,2023-01-15,7.0,Too Small,56,0,0.0,1,1,0,1,FedEx,0.0,0,0.0,3,0,4.36,1,Legitimate,0
+TEST00405,CUSTX391166,50,1178,Bronze,US,Tablet App,iPad,Debit Card,Electronics,325.92,298.47,1.0,0,2022-09-13,2022-10-19,36.0,Not As Described,52,19,36.5,1,1,0,1,USPS,0.0,0,,5,4,4.1,0,Wardrobing,3
+TEST00406,CUSTX463694,28,737,Gold,UK,Web Browser,Windows PC,Buy Now Pay Later,Clothing,79.5,75.32,0.0,0,2022-08-10,2022-08-18,8.0,Quality Issue,14,2,14.3,0,1,1,1,DHL,0.0,0,0.0,0,0,40.25,1,Legitimate,0
+TEST00407,CUSTX328194,41,722,Bronze,IN,Mobile App,Android,Crypto,Home & Kitchen,87.9,67.78,0.0,0,2022-08-15,2022-09-10,26.0,Accidental Order,80,3,3.8,1,1,1,1,DHL,0.0,0,0.0,1,2,34.58,1,Legitimate,0
+TEST00408,CUSTX220696,39,1955,Bronze,CA,Tablet App,iPhone,PayPal,Shoes,332.44,277.15,1.0,0,2022-08-27,2022-10-12,46.0,Wrong Item Sent,29,13,44.8,1,0,0,1,DHL,0.0,0,0.0,3,2,3.14,0,Wardrobing,3
+TEST00409,CUSTX186388,23,2134,New,UK,Web Browser,MacBook,Gift Card,Sports,207.9,196.9,,0,2023-11-23,2023-12-05,12.0,Changed Mind,76,5,6.6,0,1,1,1,FedEx,0.0,0,0.0,0,0,59.86,0,Legitimate,0
+TEST00410,CUSTX397976,20,157,Platinum,CA,Tablet App,MacBook,Crypto,Sports,255.96,,1.0,0,2022-08-07,2022-08-09,2.0,Defective/Broken,64,17,26.6,0,1,1,1,USPS,0.0,0,,5,3,3.05,0,Fraudulent Return,2
+TEST00411,CUSTX705122,69,2309,Bronze,DE,Tablet App,iPad,Debit Card,Books,116.19,124.65,0.0,0,2022-06-07,2022-06-24,17.0,Too Large,53,3,5.7,0,1,1,1,FedEx,0.0,0,0.0,2,1,62.52,0,Legitimate,0
+TEST00412,CUSTX227065,22,327,Silver,US,Mobile App,iPhone,Credit Card,Shoes,127.46,120.22,0.0,0,2023-04-02,2023-04-03,1.0,Gift Duplicate,65,2,3.1,0,1,0,1,DHL,0.0,0,0.0,0,0,36.49,0,Legitimate,0
+TEST00413,CUSTX139203,55,1369,Gold,UK,Mobile App,MacBook,Credit Card,Electronics,69.93,68.48,0.0,0,2023-06-11,2023-06-13,2.0,Not As Described,35,4,11.4,0,1,0,1,UPS,,0,0.0,0,0,,0,Legitimate,0
+TEST00414,CUSTX318937,23,154,Gold,CA,Web Browser,iPhone,Credit Card,Jewelry,427.76,323.69,1.0,1,2023-04-13,2023-05-11,28.0,Defective/Broken,22,7,31.8,1,1,0,1,USPS,0.0,0,0.0,2,3,2.91,1,Wardrobing,3
+TEST00415,CUSTX453749,41,1571,Gold,AU,Web Browser,iPad,Gift Card,Beauty,73.37,82.15,0.0,0,2023-02-08,2023-02-11,3.0,Quality Issue,30,3,10.0,0,1,0,1,USPS,0.0,0,0.0,0,0,46.22,0,Legitimate,0
+TEST00416,CUSTX567611,67,686,Bronze,DE,Mobile App,MacBook,Crypto,Books,110.5,90.96,0.0,0,2022-10-05,2022-10-27,22.0,Found Better Price,81,5,6.2,0,0,1,1,FedEx,0.0,0,,0,1,29.04,0,Legitimate,0
+TEST00417,CUSTX709619,31,703,Bronze,IN,Mobile App,Android,Debit Card,Beauty,173.99,150.18,,1,2023-10-30,2023-11-25,26.0,Defective/Broken,53,22,41.5,1,1,0,1,UPS,,0,1.0,3,7,,0,Policy Abuser,1
+TEST00418,CUSTX138147,70,1069,Gold,DE,Tablet App,MacBook,Gift Card,Sports,116.97,107.04,0.0,0,2023-12-09,2023-12-26,17.0,Changed Mind,32,3,9.4,0,1,0,1,DHL,0.0,0,0.0,1,1,39.54,1,Legitimate,0
+TEST00419,CUSTX850212,41,462,New,CA,Mobile App,Android,PayPal,Clothing,414.22,341.22,1.0,0,2023-02-23,2023-02-24,1.0,Accidental Order,16,1,6.2,0,1,0,1,FedEx,0.0,0,0.0,1,1,31.06,0,Legitimate,0
+TEST00420,CUSTX778962,42,972,Bronze,AU,Mobile App,iPhone,Crypto,Beauty,602.01,554.28,1.0,0,2022-11-21,2022-11-25,4.0,Quality Issue,79,26,32.9,0,1,0,0,DHL,1.0,0,0.0,1,4,3.01,0,Fraudulent Return,2
+TEST00421,CUSTX382156,49,1484,Bronze,AU,Web Browser,iPhone,Buy Now Pay Later,Toys,86.51,77.09,0.0,0,2023-07-29,2023-08-12,14.0,Too Large,20,2,10.0,0,1,0,1,USPS,0.0,0,0.0,0,2,35.06,0,Legitimate,0
+TEST00422,CUSTX936857,49,514,Gold,DE,Mobile App,Android,Buy Now Pay Later,Home & Kitchen,190.88,177.58,0.0,0,2022-12-13,2023-01-06,24.0,Too Large,55,2,3.6,1,0,0,1,DHL,1.0,0,0.0,1,3,57.39,0,Legitimate,0
+TEST00423,CUSTX999843,38,1834,,CA,Tablet App,iPhone,Credit Card,Electronics,77.17,76.93,0.0,0,2023-01-04,2023-01-19,15.0,Not As Described,73,2,2.7,0,1,1,1,USPS,,0,0.0,1,0,66.23,0,Legitimate,0
+TEST00424,CUSTX601994,70,926,Bronze,UK,Tablet App,iPhone,Gift Card,Toys,109.12,,0.0,0,2022-12-16,2023-01-10,,Too Small,71,7,9.9,1,1,0,1,DHL,,0,0.0,0,0,49.56,0,Legitimate,0
+TEST00425,CUSTX213337,39,458,Bronze,US,Mobile App,MacBook,Debit Card,Clothing,90.43,70.59,0.0,1,2023-10-13,2023-10-14,1.0,Changed Mind,49,0,0.0,1,1,1,1,FedEx,0.0,0,0.0,1,1,31.52,0,Legitimate,0
+TEST00426,CUSTX399602,57,20,New,DE,Mobile App,MacBook,Debit Card,Electronics,127.39,124.41,0.0,0,2023-01-29,2023-02-16,18.0,Too Small,45,1,2.2,0,1,1,1,USPS,0.0,0,0.0,0,0,67.39,0,Legitimate,0
+TEST00427,CUSTX183021,21,1311,New,UK,Tablet App,Android,Debit Card,Electronics,238.95,230.83,1.0,0,2023-01-28,2023-02-13,16.0,Wrong Item Sent,14,2,14.3,0,1,0,1,USPS,0.0,0,0.0,3,1,75.38,1,Legitimate,0
+TEST00428,CUSTX683487,21,2008,Bronze,FR,Mobile App,MacBook,Buy Now Pay Later,Clothing,182.38,182.42,,0,2023-09-12,2023-09-22,10.0,Accidental Order,69,6,8.7,0,0,0,1,USPS,0.0,0,0.0,1,0,,0,Legitimate,0
+TEST00429,CUSTX512120,22,201,Gold,FR,Mobile App,iPhone,Gift Card,Home & Kitchen,125.51,125.46,0.0,1,2023-03-04,2023-03-09,5.0,Wrong Item Sent,77,3,3.9,0,1,0,1,FedEx,0.0,0,0.0,2,0,43.85,0,Legitimate,0
+TEST00430,CUSTX814570,50,1301,New,UK,Web Browser,Android,Debit Card,Jewelry,184.14,207.14,1.0,0,2022-10-19,2022-10-21,2.0,Changed Mind,14,2,14.3,0,1,0,1,DHL,0.0,0,0.0,1,0,28.35,0,Legitimate,0
+TEST00431,CUSTX283348,21,1481,New,AU,Tablet App,MacBook,Debit Card,Books,232.84,271.9,1.0,0,2022-07-04,2022-07-22,18.0,Arrived Late,33,5,15.2,1,1,0,1,USPS,1.0,0,,0,0,67.51,0,Legitimate,0
+TEST00432,CUSTX922606,68,2004,Gold,US,Tablet App,MacBook,PayPal,Toys,405.19,282.94,1.0,0,2023-07-13,2023-08-04,22.0,Arrived Late,55,7,12.7,0,1,0,1,UPS,,0,0.0,0,0,25.74,0,Legitimate,0
+TEST00433,CUSTX549106,68,1881,Silver,IN,Mobile App,MacBook,PayPal,Electronics,115.35,122.55,0.0,0,2023-05-03,2023-05-15,12.0,Gift Duplicate,14,2,14.3,0,1,1,1,DHL,0.0,0,0.0,0,1,41.4,0,Legitimate,0
+TEST00434,CUSTX309459,21,1547,New,IN,Web Browser,iPad,Credit Card,Clothing,176.67,191.97,0.0,0,2023-02-25,2023-03-03,6.0,Quality Issue,56,3,5.4,0,1,0,1,USPS,0.0,0,0.0,0,0,70.11,0,Legitimate,0
+TEST00435,CUSTX665907,26,2335,Platinum,CA,Mobile App,iPhone,PayPal,Toys,142.57,,0.0,0,2023-02-28,2023-03-18,18.0,Wrong Item Sent,33,4,12.1,0,0,0,1,USPS,0.0,0,0.0,0,0,66.06,0,Legitimate,0
+TEST00436,CUSTX146626,52,1702,Bronze,IN,Mobile App,iPhone,Buy Now Pay Later,Toys,71.13,62.96,,1,2023-10-26,2023-11-06,11.0,Arrived Late,8,1,12.5,1,1,0,1,DHL,0.0,0,0.0,2,1,28.96,1,Legitimate,0
+TEST00437,CUSTX724947,39,625,New,UK,Tablet App,iPhone,Gift Card,Clothing,283.69,268.73,1.0,0,2023-05-06,2023-06-05,30.0,Changed Mind,64,7,10.9,0,1,0,1,UPS,1.0,0,0.0,1,1,13.56,1,Legitimate,0
+TEST00438,CUSTX773898,46,543,Bronze,US,Web Browser,iPad,Crypto,Beauty,107.91,104.27,0.0,0,2023-01-28,2023-02-01,4.0,Accidental Order,64,4,6.2,0,1,0,0,DHL,1.0,1,1.0,2,1,2.45,0,Fraudulent Return,2
+TEST00439,CUSTX465819,26,988,Bronze,AU,Tablet App,Windows PC,Buy Now Pay Later,Toys,204.61,167.97,0.0,0,2023-07-12,2023-08-07,26.0,Accidental Order,32,3,9.4,0,1,0,1,UPS,0.0,0,0.0,1,1,56.67,1,Legitimate,0
+TEST00440,CUSTX138167,51,223,Silver,UK,Web Browser,MacBook,Debit Card,Shoes,158.45,147.02,0.0,0,2023-01-15,2023-01-23,8.0,Defective/Broken,57,5,8.8,0,0,0,1,USPS,0.0,0,,0,0,52.53,0,Legitimate,0
+TEST00441,CUSTX565620,19,724,New,US,Tablet App,MacBook,Gift Card,Beauty,103.52,85.25,0.0,0,2023-03-29,2023-04-23,25.0,Defective/Broken,63,6,9.5,1,1,1,1,FedEx,0.0,0,0.0,2,0,14.85,1,Legitimate,0
+TEST00442,CUSTX193309,70,693,Gold,DE,Web Browser,MacBook,PayPal,Books,360.65,366.32,1.0,0,2023-06-14,2023-07-02,18.0,Too Large,23,10,43.5,1,1,0,1,FedEx,0.0,0,0.0,3,5,55.71,0,Policy Abuser,1
+TEST00443,CUSTX399057,37,1531,Bronze,IN,Mobile App,Windows PC,Debit Card,Electronics,284.75,302.01,1.0,0,2022-06-28,2022-07-11,,Arrived Late,34,2,5.9,0,0,1,1,USPS,0.0,0,0.0,0,2,57.28,0,Legitimate,0
+TEST00444,CUSTX852895,37,2234,Silver,DE,Mobile App,Android,Credit Card,Beauty,67.81,77.83,0.0,0,2022-12-23,2023-01-09,17.0,Found Better Price,57,6,10.5,1,0,1,1,UPS,0.0,0,0.0,1,0,,0,Legitimate,0
+TEST00445,CUSTX983078,24,2152,Gold,IN,Web Browser,Android,Crypto,Electronics,108.19,92.67,0.0,0,2023-08-07,2023-09-11,35.0,Gift Duplicate,43,17,39.5,1,1,0,1,UPS,0.0,0,0.0,3,6,1.4,1,Wardrobing,3
+TEST00446,CUSTX141030,51,1328,Silver,UK,Web Browser,Android,PayPal,Sports,79.52,63.02,0.0,1,2023-08-12,2023-09-08,27.0,Not As Described,19,2,10.5,0,1,0,1,DHL,0.0,0,0.0,1,0,49.16,1,Legitimate,0
+TEST00447,CUSTX777489,36,943,Platinum,FR,Tablet App,iPad,Crypto,Jewelry,46.47,34.37,,0,2023-10-04,2023-10-28,24.0,Not As Described,72,5,6.9,0,0,0,1,USPS,,0,0.0,0,0,15.62,0,Legitimate,0
+TEST00448,CUSTX789723,37,621,Gold,UK,Web Browser,iPad,Crypto,Books,165.8,130.5,0.0,0,2022-10-29,2022-11-25,27.0,Item Not Received,62,4,6.5,1,1,0,1,USPS,0.0,0,0.0,2,0,31.58,1,Legitimate,0
+TEST00449,CUSTX815906,48,869,Gold,US,Mobile App,MacBook,Crypto,Clothing,292.02,250.17,1.0,1,2022-06-04,2022-06-15,11.0,Found Better Price,26,0,0.0,0,1,0,1,UPS,1.0,0,0.0,1,2,73.45,0,Legitimate,0
+TEST00450,CUSTX158733,40,1037,Bronze,CA,Mobile App,Android,Credit Card,Shoes,355.09,312.99,,1,2023-01-19,2023-01-30,11.0,Gift Duplicate,37,3,8.1,1,1,0,1,FedEx,0.0,0,0.0,1,0,35.17,1,Legitimate,0
+TEST00451,CUSTX976762,48,530,Gold,DE,Web Browser,iPad,Crypto,Clothing,184.7,176.26,0.0,0,2023-11-04,2023-11-07,3.0,Too Large,37,14,37.8,1,0,1,1,USPS,0.0,0,0.0,4,3,1.08,1,Fraudulent Return,2
+TEST00452,CUSTX478158,65,1607,Bronze,FR,Mobile App,Windows PC,Crypto,Beauty,91.65,105.33,0.0,1,2022-06-07,2022-07-01,24.0,Gift Duplicate,35,2,5.7,0,1,0,1,UPS,0.0,0,0.0,0,0,31.82,0,Legitimate,0
+TEST00453,CUSTX778219,59,129,Bronze,CA,Web Browser,iPad,Credit Card,Shoes,329.92,316.52,1.0,0,2022-07-05,2022-07-19,14.0,Arrived Late,74,1,1.4,0,1,0,1,UPS,0.0,0,0.0,0,1,24.37,0,Legitimate,0
+TEST00454,CUSTX767584,44,1780,Bronze,AU,Tablet App,iPad,Credit Card,Toys,456.51,494.48,1.0,0,2022-10-01,2022-10-06,5.0,Item Not Received,64,36,56.2,0,0,1,0,DHL,0.0,0,0.0,6,2,4.64,0,Fraudulent Return,2
+TEST00455,CUSTX348371,68,1615,Bronze,FR,Tablet App,Windows PC,Debit Card,Sports,79.51,77.86,,0,2022-12-05,2022-12-28,23.0,Wrong Item Sent,78,4,5.1,0,0,1,1,FedEx,0.0,0,0.0,1,1,36.0,0,Legitimate,0
+TEST00456,CUSTX452492,66,2001,Bronze,DE,Tablet App,Windows PC,Credit Card,Electronics,250.89,266.6,1.0,0,2023-06-23,2023-06-24,1.0,Not As Described,22,3,13.6,1,1,0,1,USPS,0.0,0,0.0,0,2,66.65,1,Legitimate,0
+TEST00457,CUSTX669507,19,2222,New,UK,Tablet App,Android,Credit Card,Books,216.95,229.18,1.0,0,2023-02-28,2023-03-21,21.0,Quality Issue,83,8,9.6,0,1,1,1,DHL,0.0,0,0.0,1,1,26.47,0,Legitimate,0
+TEST00458,CUSTX451363,44,1860,New,IN,Mobile App,Windows PC,Crypto,Electronics,339.21,294.83,1.0,1,2022-10-24,2022-11-10,17.0,Found Better Price,62,6,9.7,0,1,1,1,FedEx,0.0,0,0.0,0,1,23.01,0,Legitimate,0
+TEST00459,CUSTX548887,60,1833,Bronze,FR,Web Browser,iPhone,Gift Card,Shoes,181.35,185.67,0.0,0,2022-07-06,2022-07-24,18.0,Defective/Broken,61,2,3.3,0,1,0,1,UPS,0.0,0,0.0,1,1,57.68,1,Legitimate,0
+TEST00460,CUSTX275905,30,486,Silver,FR,Web Browser,MacBook,Gift Card,Beauty,934.41,802.56,1.0,0,2023-03-12,2023-03-16,,Item Not Received,14,4,28.6,0,1,0,1,FedEx,1.0,0,,6,2,0.72,0,Fraudulent Return,2
+TEST00461,CUSTX855172,51,1656,New,AU,Tablet App,Android,Debit Card,Sports,91.1,75.16,0.0,0,2023-01-09,2023-01-25,16.0,Arrived Late,83,1,1.2,0,1,1,1,UPS,0.0,0,0.0,1,0,53.83,0,Legitimate,0
+TEST00462,CUSTX334129,42,1266,,CA,Tablet App,Android,Gift Card,Books,163.66,,0.0,0,2022-10-14,2022-11-04,21.0,Changed Mind,65,1,1.5,0,0,1,1,FedEx,0.0,0,0.0,0,0,62.57,1,Legitimate,0
+TEST00463,CUSTX524120,27,1208,,US,Mobile App,Windows PC,Buy Now Pay Later,Clothing,233.63,207.88,1.0,0,2022-11-04,2022-11-19,15.0,Defective/Broken,50,1,2.0,0,1,0,1,USPS,0.0,0,0.0,2,2,62.07,1,Legitimate,0
+TEST00464,CUSTX276598,50,197,Platinum,DE,Web Browser,Android,Debit Card,Sports,109.29,101.7,0.0,0,2023-09-26,2023-10-23,27.0,Not As Described,63,5,7.9,0,1,0,1,UPS,0.0,0,0.0,0,1,49.41,1,Legitimate,0
+TEST00465,CUSTX971005,32,1081,Silver,AU,Mobile App,Windows PC,Debit Card,Shoes,150.44,142.91,0.0,1,2023-05-13,2023-05-16,3.0,Quality Issue,30,6,20.0,0,1,0,0,UPS,0.0,0,1.0,4,1,3.01,0,Fraudulent Return,2
+TEST00466,CUSTX702250,21,2210,Silver,CA,Tablet App,Android,Gift Card,Electronics,53.86,50.21,0.0,0,2023-12-06,2023-12-13,7.0,Quality Issue,29,3,10.3,0,1,0,1,FedEx,0.0,0,0.0,0,0,24.04,1,Legitimate,0
+TEST00467,CUSTX135286,63,2105,New,FR,Web Browser,iPad,Credit Card,Jewelry,195.43,172.57,0.0,0,2022-11-01,2022-11-21,20.0,Accidental Order,26,1,3.8,1,1,1,1,DHL,0.0,0,0.0,0,0,67.41,0,Legitimate,0
+TEST00468,CUSTX280056,49,1358,New,FR,Mobile App,Android,PayPal,Sports,218.19,211.33,,0,2023-02-27,2023-03-20,21.0,Defective/Broken,39,5,12.8,0,1,0,1,UPS,0.0,0,0.0,0,0,48.15,0,Legitimate,0
+TEST00469,CUSTX599599,52,336,New,UK,Tablet App,MacBook,Gift Card,Toys,284.4,300.1,1.0,0,2022-12-17,2022-12-31,14.0,Gift Duplicate,31,2,6.5,0,1,0,1,USPS,0.0,0,0.0,1,0,19.92,0,Legitimate,0
+TEST00470,CUSTX627937,69,315,,FR,Tablet App,MacBook,Credit Card,Books,241.19,227.22,1.0,0,2022-06-21,2022-06-24,3.0,Not As Described,69,5,7.2,0,1,0,0,USPS,1.0,0,0.0,2,4,4.06,0,Fraudulent Return,2
+TEST00471,CUSTX214220,48,1003,Silver,CA,Mobile App,Windows PC,Crypto,Beauty,184.72,161.11,1.0,1,2023-05-09,2023-05-25,16.0,Arrived Late,25,4,16.0,0,1,0,1,FedEx,,0,0.0,0,2,8.83,0,Legitimate,0
+TEST00472,CUSTX773084,51,1756,Silver,IN,Mobile App,iPhone,Crypto,Books,74.78,68.32,0.0,0,2023-12-04,2023-12-20,16.0,Too Small,48,6,12.5,0,1,1,1,DHL,,0,0.0,1,1,28.16,1,Legitimate,0
+TEST00473,CUSTX955585,22,437,Silver,CA,Web Browser,Windows PC,Credit Card,Books,158.48,149.41,0.0,1,2023-03-04,2023-03-31,27.0,Accidental Order,26,1,3.8,1,1,0,1,DHL,0.0,0,0.0,0,0,57.92,0,Legitimate,0
+TEST00474,CUSTX607888,47,373,Bronze,CA,Mobile App,Android,Credit Card,Books,132.92,104.03,0.0,0,2022-11-04,2022-11-05,,Found Better Price,50,3,6.0,1,1,1,1,USPS,0.0,0,0.0,0,0,,0,Legitimate,0
+TEST00475,CUSTX226653,38,337,Bronze,US,Mobile App,MacBook,PayPal,Sports,90.15,91.22,0.0,1,2023-02-14,2023-03-04,18.0,Defective/Broken,7,1,14.3,0,1,0,1,USPS,0.0,0,0.0,0,1,52.64,0,Legitimate,0
+TEST00476,CUSTX399812,29,2054,New,AU,Mobile App,MacBook,Crypto,Shoes,107.77,86.42,0.0,1,2023-11-24,2023-12-13,19.0,Quality Issue,19,2,10.5,1,1,0,1,USPS,0.0,0,,0,0,21.4,1,Legitimate,0
+TEST00477,CUSTX198644,24,988,Gold,UK,Tablet App,MacBook,Debit Card,Books,84.43,77.51,0.0,1,2023-06-07,2023-07-04,,Accidental Order,33,4,12.1,0,0,1,1,DHL,0.0,0,0.0,0,0,60.65,0,Legitimate,0
+TEST00478,CUSTX933212,26,2482,Bronze,CA,Mobile App,Windows PC,Debit Card,Toys,67.9,73.71,0.0,0,2022-09-08,2022-10-08,,Gift Duplicate,65,9,13.8,0,0,1,1,USPS,0.0,0,0.0,1,0,49.48,0,Legitimate,0
+TEST00479,CUSTX332372,33,699,Bronze,UK,Mobile App,iPhone,Crypto,Shoes,268.82,229.07,1.0,1,2022-11-11,2022-12-25,44.0,Too Small,68,31,45.6,1,1,0,1,DHL,,0,0.0,3,1,3.1,0,Wardrobing,3
+TEST00480,CUSTX947192,24,473,Bronze,AU,Tablet App,iPhone,Credit Card,Toys,337.01,326.63,1.0,1,2023-08-09,2023-08-10,1.0,Not As Described,31,2,6.5,0,1,0,1,USPS,0.0,0,0.0,0,0,44.74,0,Legitimate,0
+TEST00481,CUSTX509893,45,527,Bronze,IN,Mobile App,Android,Crypto,Sports,56.87,59.62,,0,2022-12-09,2022-12-12,3.0,Too Large,47,16,34.0,1,0,0,1,USPS,1.0,0,1.0,6,3,72.33,0,Policy Abuser,1
+TEST00482,CUSTX435962,31,2204,Bronze,UK,Tablet App,iPad,Crypto,Clothing,126.8,119.42,0.0,0,2022-06-04,2022-06-23,19.0,Quality Issue,77,9,11.7,0,0,1,1,UPS,0.0,0,0.0,1,2,2.59,1,Legitimate,0
+TEST00483,CUSTX647069,54,387,Gold,AU,Web Browser,Windows PC,PayPal,Clothing,200.24,208.71,1.0,0,2022-12-22,2023-01-01,10.0,Not As Described,83,12,14.5,1,1,0,1,DHL,1.0,0,0.0,0,0,51.95,1,Legitimate,0
+TEST00484,CUSTX178505,32,1545,Silver,DE,Tablet App,Windows PC,Gift Card,Books,129.28,135.37,0.0,0,2023-08-29,2023-09-23,25.0,Too Large,22,1,4.5,0,1,1,1,UPS,,0,0.0,0,1,46.82,1,Legitimate,0
+TEST00485,CUSTX650309,29,516,Gold,DE,Web Browser,Android,Credit Card,Jewelry,66.0,58.42,0.0,1,2023-05-07,2023-05-15,8.0,Arrived Late,60,2,3.3,0,0,0,1,DHL,0.0,0,0.0,0,1,47.59,0,Legitimate,0
+TEST00486,CUSTX176464,54,656,New,UK,Tablet App,MacBook,Crypto,Clothing,88.9,86.85,0.0,0,2022-12-17,2022-12-28,11.0,Gift Duplicate,11,2,18.2,0,1,0,1,UPS,0.0,0,0.0,1,1,11.0,1,Legitimate,0
+TEST00487,CUSTX701920,29,1780,Silver,US,Tablet App,Android,PayPal,Shoes,74.18,68.93,,0,2023-04-12,2023-04-27,,Gift Duplicate,8,0,0.0,0,1,0,1,FedEx,,0,0.0,2,0,71.05,1,Legitimate,0
+TEST00488,CUSTX518162,30,830,Gold,IN,Tablet App,MacBook,Gift Card,Electronics,237.2,168.06,1.0,0,2023-11-28,2023-12-23,25.0,Quality Issue,44,1,2.3,0,0,0,1,DHL,0.0,0,0.0,0,0,28.46,0,Legitimate,0
+TEST00489,CUSTX188737,21,2081,New,DE,Mobile App,Windows PC,Buy Now Pay Later,Toys,157.01,174.54,0.0,0,2023-03-19,2023-03-28,9.0,Not As Described,84,48,57.1,0,0,0,1,DHL,0.0,0,1.0,2,3,72.64,0,Policy Abuser,1
+TEST00490,CUSTX809947,39,2316,New,AU,Mobile App,Windows PC,Debit Card,Home & Kitchen,202.89,256.75,1.0,0,2023-12-19,2023-12-21,2.0,Not As Described,61,36,59.0,1,0,1,1,USPS,0.0,0,0.0,3,3,3.63,0,Fraudulent Return,2
+TEST00491,CUSTX112455,28,1523,New,CA,Tablet App,MacBook,Crypto,Shoes,963.32,728.68,1.0,0,2022-07-25,2022-09-07,44.0,Changed Mind,84,20,23.8,1,1,0,1,FedEx,0.0,0,0.0,2,1,3.93,1,Wardrobing,3
+TEST00492,CUSTX356663,24,2334,Gold,US,Tablet App,iPhone,PayPal,Clothing,113.25,97.62,0.0,1,2022-06-21,2022-07-19,28.0,Too Small,10,1,10.0,0,1,0,1,UPS,0.0,0,0.0,1,0,23.26,1,Legitimate,0
+TEST00493,CUSTX484389,18,1763,Bronze,AU,Mobile App,MacBook,PayPal,Toys,95.36,80.91,0.0,0,2023-06-17,2023-07-05,18.0,Defective/Broken,65,6,9.2,0,1,0,1,USPS,0.0,0,,0,0,64.35,1,Legitimate,0
+TEST00494,CUSTX199892,69,2382,Bronze,IN,Tablet App,iPhone,Buy Now Pay Later,Clothing,201.45,176.4,0.0,0,2022-08-25,2022-09-02,8.0,Accidental Order,39,6,15.4,0,1,1,1,FedEx,0.0,0,0.0,0,0,48.1,1,Legitimate,0
+TEST00495,CUSTX978097,61,171,Platinum,AU,Web Browser,iPad,Credit Card,Books,290.98,307.8,1.0,0,2022-09-13,2022-09-22,9.0,Defective/Broken,79,1,1.3,1,1,0,0,UPS,0.0,0,0.0,0,1,41.0,1,Legitimate,0
+TEST00496,CUSTX301533,68,1016,New,DE,Tablet App,iPad,PayPal,Beauty,140.92,114.29,0.0,0,2022-10-24,2022-10-26,2.0,Found Better Price,57,4,7.0,0,1,0,1,USPS,0.0,0,0.0,1,2,28.37,0,Legitimate,0
+TEST00497,CUSTX325328,67,1903,Gold,AU,Tablet App,MacBook,Buy Now Pay Later,Home & Kitchen,264.18,201.96,1.0,0,2023-05-31,2023-06-01,1.0,Changed Mind,69,5,7.2,1,1,0,0,UPS,0.0,1,0.0,3,4,4.07,0,Fraudulent Return,2
+TEST00498,CUSTX550540,41,1016,Bronze,DE,Mobile App,MacBook,Crypto,Sports,245.43,202.31,1.0,0,2023-07-08,2023-08-16,39.0,Too Small,76,25,32.9,1,1,0,1,DHL,0.0,0,0.0,2,2,3.17,0,Wardrobing,3
+TEST00499,CUSTX658394,65,2369,Silver,CA,Web Browser,iPhone,Credit Card,Jewelry,239.42,223.22,1.0,0,2023-05-07,2023-05-09,2.0,Too Large,31,1,3.2,0,1,0,1,UPS,0.0,0,0.0,1,1,65.9,0,Legitimate,0
